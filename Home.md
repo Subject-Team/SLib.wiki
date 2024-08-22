@@ -49,6 +49,7 @@ SLIB offers a variety of functions to streamline your development process:
 - **SaveLog()**: Save a log entry.
 - **OSOpen()**: Open a file with the default OS application.
 - **FullPath()**: Get the full path of a file.
+- **MergeUnique()**:Combine two array.
 
 ## Documentation
 
