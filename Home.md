@@ -51,4 +51,6 @@ For detailed documentation and examples, visit our [GitHub repository](https://g
 
 ## Community and Support
 
-Join our community to share your experiences, ask questions, and get support from other SLIB users. Check out our [GitHub repository](https://github.com/Subject-Team/SLib) for the latest updates and contributions.
+Join our community to share your experiences, ask questions, and get support from other SLib users. Check out our [GitHub repository](https://github.com/Subject-Team/SLib) for the latest updates and contributions.
+
+[Godot forum page](https://forum.godotengine.org/t/slib-library-for-useful-codes/77760/1)
