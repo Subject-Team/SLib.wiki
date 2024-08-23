@@ -44,6 +44,8 @@ SLIB offers a variety of functions to streamline your development process:
 - **OSOpen()**: Open a file with the default OS application.
 - **FullPath()**: Get the full path of a file.
 - **MergeUnique()**:Combine two array.
+- **FindChildOfClass()**: Finds the first child of a given class.
+- **expDecay()**: Time based smooth interpolation.
 
 ## Documentation
 
