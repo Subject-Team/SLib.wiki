@@ -18,12 +18,6 @@ To start using SLIB, follow these steps:
 
 1. **Save the SLib Script**: Download `SLib.gd` and save it in the root directory of your project. [Releases](https://github.com/Subject-Team/SLib/releases)
 2. **Auto Load Setup**: Go to Project Settings > Auto Load, and add `res://SLib.gd` with the name `SLib`.
-3. **Initialize in Scripts**: Add the following code at the top of your GDScript files:
-   ```gdscript
-   var SLib
-   func _ready():
-       SLib = get_node("/root/SLib")
-   ```
 
 Now you can use SLib functions in your scripts like this:
 ```gdscript
