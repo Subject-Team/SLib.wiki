@@ -65,8 +65,8 @@ SLib.GetLog()
 SLib.GetProjectSetting(%art%)
 [macro] GoScene %arg%
 SLib.GoToScene(%arg%)
-[macro] %arg1% = Load %arg2%
-%arg1% = SLib.LoadFile(%arg2%)
+[macro] Load %arg%
+SLib.LoadFile(%arg%)
 [macro] Merge %arg1% and %arg2%
 SLib.MergeUnique(%arg1%, %arg2%)
 [macro] Open %arg%
@@ -128,7 +128,7 @@ Open a GDScript file and type `Save "SLib" in "res://SLibTest.Save"` and press e
 
 `GoScene %name%` to `SLib.GoToScene(%name%)`
 
-`%var% = Load %path%` to `%var% = SLib.LoadFile(%path%)`
+`Load %path%` to `SLib.LoadFile(%path%)`
 
 `Merge %array1% and %array2%` to `SLib.MergeUnique(%array1%, %array2%)`
 
