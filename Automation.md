@@ -2,7 +2,7 @@
 
 This page guides you to automate the use of SLib.
 
-## Step 1: Install SLib for the project
+### Step 1: Install SLib for the project
 
 See [here](https://github.com/Subject-Team/SLib#how-to-install) for installation guide.
 
@@ -35,13 +35,13 @@ func _ready():
 ```
 Wait a few moments, if you do not receive an error, the installation is complete! Now you can erase the code.
 
-## Step 2: Install GDScriptMacros for the project
+### Step 2: Install GDScriptMacros for the project
 
 Click on AssetLib and search for Macros and install GDScriptMacros on project.
 
 Go to Project > Project Settings > Plugins and enable GDScriptMacros.
 
-## Step 3: Optimize GDScriptMacros for SLib
+### Step 3: Optimize GDScriptMacros for SLib
 
 Open `res://addons/GDScriptMacros/macros.txt` and paste this at the end of the file:
 ```
@@ -104,11 +104,11 @@ SLib.expDecay(%arg1%, %arg2%, %arg3%, %arg4%)
 ```
 Save file and reload project. (Use Project > Reload Current Project)
 
-## Step 4: Test automation
+### Step 4: Test automation
 
 Open a GDScript file and type `Save "SLib" in "res://SLibTest.Save"` and press enter to run automation!
 
-### Default macros
+#### Default macros
 
 `Appear %object%` to `SLib.Appear(%object%)`
 
@@ -164,8 +164,62 @@ Open a GDScript file and type `Save "SLib" in "res://SLibTest.Save"` and press e
 
 `expDecay %arg1% %arg2% %decay% %delta% ` to `SLib.expDecay(%arg1%, %arg2%, %decay%, %delta%)`
 
-## Step 5: Personalization automation (optional)
+### Step 5: Personalization automation (optional)
 
 If you want to customize the macros, use this text:
 
 in Godot's Script Editor write a macro and execute it by moving your caret cursor off the line. Press Enter or Right-arrow-key to do this easily without having code completion interfere. Keep in mind if the macro has arguments then you need to match the same number of words for it to execute. Lines that begin with [macro] determine what you must write inside of Godot for the macro to execute (excluding the "[macro]" prefix) Subsequent lines after the [macro] line determine the resulting text that is placed upon executing the macro. This includes blank lines too. In the [macro] line, subsequent words (encased in % if you want) determine the arguments for replacement words in the resulting text. For example; if the macro is "[macro] test %argument57%" but in Godot you write "test hello", all occurences of the resulting text's %argument57% will be replaced with "hello".
+
+### Recommended macros
+
+#### Fast Load
+If you save file locations in `FileLocation_%var_name%` format, you can use FastLoad:
+```
+# GDScript file
+
+...
+
+var FileLocation_PlayerName = "res://PlayerName.save"
+var PlayerName = "Player 1"
+
+...
+
+```
+```
+# macros.txt
+
+...
+
+[macro] FastLoad %arg%
+%arg% = SLib.LoadFile(FileLocation_%arg%)
+
+...
+
+```
+For use automation type `FastLoad PlayerName` to `PlayerName = SLib.LoadFile(FileLocation_PlayerName)`
+
+#### Fast Save
+If you save file locations in `FileLocation_%var_name%` format, you can use FastLoad:
+```
+# GDScript file
+
+...
+
+var FileLocation_PlayerName = "res://PlayerName.save"
+var PlayerName = "Player 1"
+
+...
+
+```
+```
+# macros.txt
+
+...
+
+[macro] Save %arg%
+SLib.SaveFile(FileLocation_%arg%, %arg%)
+
+...
+
+```
+For use automation type `Save PlayerName` to `SLib.SaveFile(FileLocation_PlayerName, PlayerName)`
