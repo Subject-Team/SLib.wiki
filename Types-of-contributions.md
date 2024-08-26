@@ -1,4 +1,4 @@
-# Types of contributions :memo:
+
 You can contribute to the SLib in several ways. This repo is a place to discuss and collaborate!
 
 ### :lady_beetle: Issues
