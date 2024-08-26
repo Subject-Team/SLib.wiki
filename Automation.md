@@ -1,5 +1,3 @@
-# Automation
-
 This page guides you to automate the use of SLib.
 
 ### Step 1: Install SLib for the project
