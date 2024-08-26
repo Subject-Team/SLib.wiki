@@ -26,26 +26,7 @@ SLib.FunctionName(parameters)
 
 ## Available Functions
 
-SLIB offers a variety of functions to streamline your development process:
-
-- **GoToScene()**: Transition between scenes easily.
-- **SetProjectSetting()**: Modify project settings.
-- **GetProjectSetting()**: Retrieve project settings.
-- **Reload()**: Reload the current scene.
-- **Exit()**: Exit the application.
-- **Wait()**: Pause execution for a specified duration.
-- **SaveFile()**: Save data to a file.
-- **LoadFile()**: Load data from a file.
-- **BackupFile()**: Create a backup of a file.
-- **SendError()**: Log an error message.
-- **SendWarning()**: Log a warning message.
-- **SendAlert()**: Display an alert message.
-- **SaveLog()**: Save a log entry.
-- **OSOpen()**: Open a file with the default OS application.
-- **FullPath()**: Get the full path of a file.
-- **MergeUnique()**:Combine two array.
-- **FindChildOfClass()**: Finds the first child of a given class.
-- **expDecay()**: Time based smooth interpolation.
+To explore the capabilitiesو see [Capabilities page](https://github.com/Subject-Team/SLib/wiki/Capabilities) in SLib wiki.
 
 ## Documentation
 
