@@ -41,65 +41,8 @@ Go to Project > Project Settings > Plugins and enable GDScriptMacros.
 
 ### Step 3: Optimize GDScriptMacros for SLib
 
-Open `res://addons/GDScriptMacros/macros.txt` and paste this at the end of the file:
-```
-[macro] Appear %arg%
-SLib.Appear(%arg%)
-[macro] Backup %arg%
-SLib.BackupFile(%arg%)
-[macro] Disappear %arg%
-SLib.Disappear(%arg%)
-[macro] Exit
-SLib.Exit()
-[macro] Close
-SLib.Exit()
-[macro] Find %arg2% Child in %arg1%
-SLib.FindChildOfClass(%arg1%, %arg2%)
-[macro] FPath %arg%
-SLib.FullPath(%arg%)
-[macro] GetLog
-SLib.GetLog()
-[macro] GetPS %arg%
-SLib.GetProjectSetting(%art%)
-[macro] GoScene %arg%
-SLib.GoToScene(%arg%)
-[macro] Load %arg%
-SLib.LoadFile(%arg%)
-[macro] Merge %arg1% and %arg2%
-SLib.MergeUnique(%arg1%, %arg2%)
-[macro] Open %arg%
-SLib.OSOpen(%arg%)
-[macro] Pause
-SLib.PauseChange(true)
-[macro] Unpause
-SLib.PauseChange(false)
-[macro] Pause = %arg%
-SLib.PauseChange(%arg%)
-[macro] Reload
-SLib.Reload()
-[macro] RDict %arg%
-SLib.ReverseDict(%arg%)
-[macro] Save %arg1% in %arg2%
-SLib.SaveFile(%arg2%, %arg1%)
-[macro] SaveLog %arg%
-SLib.SaveLog(%arg%)
-[macro] Alert %arg%
-SLib.SendAlert(%arg%)
-[macro] Error
-SLib.SendError()
-[macro] Error %arg%
-SLib.SendError(%arg%)
-[macro] Warning
-SLib.SendWarning()
-[macro] Warning %arg%
-SLib.SendWarning(%arg%)
-[macro] Set %arg2% for %arg1% PS
-SLib.SetProjectSetting(%arg1%, %arg2%)
-[macro] Wait %arg%
-await SLib.Wait(%arg%)
-[macro] expDecay %arg1% %arg2% %arg3% %arg4% 
-SLib.expDecay(%arg1%, %arg2%, %arg3%, %arg4%)
-```
+Replace the file `res://addons/GDScriptMacros/macros.txt` with the `macros.txt` file specific to SLib. [Download from releases](https://github.com/Subject-Team/SLib/releases)
+
 Save file and reload project. (Use Project > Reload Current Project)
 
 ### Step 4: Test automation
