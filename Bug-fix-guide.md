@@ -13,3 +13,7 @@ This warning show in the editor output when the project is opened:
 Delete the files `res://addons/SLib/SLibDefaults.cfg` and `res://addons/SLib/SLibFileLocations.cfg` and reload the project.
 > [!NOTE]
 > If you get a warning again, reload the app again.
+
+## Report a bug
+
+Didn't find the desired bug? [Report a bug](https://github.com/Subject-Team/SLib/issues/new?assignees=&labels=&projects=&template=bug_report.md&title=) to be investigated and fixed.
