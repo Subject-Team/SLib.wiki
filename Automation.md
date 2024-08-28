@@ -1,51 +1,22 @@
 This page guides you to automate the use of SLib.
 
-### Step 1: Install SLib for the project
+### Prerequisites:
+- Install SLib
+- Install and activate SLib Plugin
 
-See [here](https://github.com/Subject-Team/SLib#how-to-install) for installation guide.
-
-Once the installation is complete, open a GDScript file. Copy and paste this code on file:
-```
-func _ready():
-	SLib.Appear()
-	SLib.BackupFile()
-	SLib.Disappear()
-	SLib.Exit()
-	SLib.FindChildOfClass()
-	SLib.FullPath()
-	SLib.GetLog()
-	SLib.GetProjectSetting()
-	SLib.GoToScene()
-	SLib.LoadFile()
-	SLib.MergeUnique()
-	SLib.OSOpen()
-	SLib.PauseChange()
-	SLib.Reload()
-	SLib.ReverseDict()
-	SLib.SaveFile()
-	SLib.SaveLog()
-	SLib.SendAlert()
-	SLib.SendError()
-	SLib.SendWarning()
-	SLib.SetProjectSetting()
-	SLib.Wait()
-	SLib.expDecay()
-```
-Wait a few moments, if you do not receive an error, the installation is complete! Now you can erase the code.
-
-### Step 2: Install GDScriptMacros for the project
+### Step 1: Install GDScriptMacros for the project
 
 Click on AssetLib and search for Macros and install GDScriptMacros on project.
 
 Go to Project > Project Settings > Plugins and enable GDScriptMacros.
 
-### Step 3: Optimize GDScriptMacros for SLib
+### Step 2: Optimize GDScriptMacros for SLib
 
 Replace the file `res://addons/GDScriptMacros/macros.txt` with the `macros.txt` file specific to SLib. [Download from releases](https://github.com/Subject-Team/SLib/releases)
 
 Save file and reload project. (Use Project > Reload Current Project)
 
-### Step 4: Test automation
+### Step 3: Test automation
 
 Open a GDScript file and type `Save "SLib" in "res://SLibTest.Save"` and press enter to run automation!
 
@@ -105,7 +76,7 @@ Open a GDScript file and type `Save "SLib" in "res://SLibTest.Save"` and press e
 
 `expDecay %arg1% %arg2% %decay% %delta% ` to `SLib.expDecay(%arg1%, %arg2%, %decay%, %delta%)`
 
-### Step 5: Personalization automation (optional)
+### Step 4: Personalization automation (optional)
 
 If you want to customize the macros, use this text:
 
