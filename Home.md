@@ -2,7 +2,7 @@
 
 ## Overview
 
-**SLIB (Subject Library)** is a Godot library designed to simplify and enhance your development experience. It provides a set of ready-to-use, standard codes that eliminate the need to write repetitive and lengthy scripts. SLib is lightweight, easy to install, and helps make your code more readable and maintainable.
+SLib is a Godot library designed to simplify and enhance your development experience. It provides a set of ready-to-use, standard codes that eliminate the need to write repetitive and lengthy scripts. SLib is lightweight, easy to install, and helps make your code more readable and maintainable.
 
 ## Key Features
 
@@ -16,13 +16,30 @@
 
 To start using SLIB, follow these steps:
 
-1. **Save the SLib Script**: Download `SLib.gd` and save it in the root directory of your project. [Releases](https://github.com/Subject-Team/SLib/releases)
-2. **Auto Load Setup**: Go to Project Settings > Auto Load, and add `res://SLib.gd` with the name `SLib`.
+### Step1: Install SLib Main Script 
+1. **Get SLib Main Script**: Download and copy `SLib.gd` in your project directory. [Download from releases](https://github.com/Subject-Team/SLib/releases)
+2. **AutoLoad Setup**: Go to `Project Settings > Auto Load`, and add `res://SLib.gd` with the name `SLib` in project autoload.
 
-Now you can use SLib functions in your scripts like this:
+### Step2: Install SLibConfig Plugin
+1. **Get SLibConfig**: Download `SLibConfig.zip` from [releases](https://github.com/Subject-Team/SLib/releases).
+2. **Import Plugin**: Open your project, go to `AssetLib`, click on `Import...` and import `SLibConfig.zip` file.
+3. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLibConfig` status to enable.
+
+### Step3: Activate Automation
+See [here](https://github.com/Subject-Team/SLib/wiki/Automation) for set up automation.
+
+### Step3: Finishing Installation
+1. **Reload Project**: To apply changes use `Project > Reload Current Project`.
+2. **Check Plugin**: Go to `Project > Project Settings > General` and search `SLib/`, if you have settings in `SLib/` plugin installed.
+3. **Check Script**: Open a GDScript file and paste this code in the file and wait a few moments, if you do not receive an error, the installation is complete, and you can erase the code:
 ```gdscript
-SLib.FunctionName(parameters)
+func _ready():
+    SLib.MergeUnique([2],[3])
 ```
+4. **Check Automation**: Write `Save "Test" in "res://Test.save"` and press enter or right-arrow, if code changed to `SLib.SaveFile("res://Test.save", "Test")` automation setup is correct.
+
+### Finish
+Congratulations, now you can use all the features of SLib!
 
 ## Available Functions
 
