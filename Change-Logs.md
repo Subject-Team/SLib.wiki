@@ -1,9 +1,9 @@
 
-1.0.4 (not published)
+[1.0.4](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
 - Add CustomSort function.
 - Add GetPath function.
 
-[1.0.3](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-B2)
+[1.0.3](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-S)
 - Add FindChildOfClass function.
 - Add expDecay function.
 - Write types.
