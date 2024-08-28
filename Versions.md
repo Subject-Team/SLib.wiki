@@ -1,3 +1,5 @@
+[V1.0.4 - Stable](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
+
 [V1.0.3 - Stable](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-S)
 
 [V1.0.3 - Beta2](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-B2)
