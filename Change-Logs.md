@@ -1,5 +1,8 @@
 > This page is updated for version 1.0.4
 
+1.0.5 (Not published)
+- Apply GDScript Style Guide
+
 [1.0.4](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
 - Add CustomSort function.
 - Add GetPath function.
