@@ -1,3 +1,5 @@
+> This page is updated for version 1.0.4
+
 [snipercup](https://github.com/snipercup) for:
 - Add MergeUnique function
 - Remove FullUnique parameter from MergeUnique
