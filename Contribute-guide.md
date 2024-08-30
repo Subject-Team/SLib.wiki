@@ -1,3 +1,5 @@
+> This page is updated for version 1.0.4
+
 # Start Contribute
 This guide is intended for new contributors. It teaches you the basics of project participation. By contributing, you can improve the project and use better versions of it in your applications. If you are a user reading this page, you can contribute to the bug report by posting a topic.
 See here for [Types of contributions](https://github.com/Subject-Team/SLib/wiki/Types-of-contributions)
