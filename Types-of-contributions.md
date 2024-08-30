@@ -35,10 +35,6 @@ Develop the C# version in parallel.
 
 A solution to contribute to everything without making direct changes.
 
-### Pull requests
-
-A [pull request](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-requests) is a way to suggest changes in our repository.
-
 ### Discussions
 
 Participate in discussions
