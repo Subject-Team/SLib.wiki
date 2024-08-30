@@ -1,3 +1,4 @@
+> This page is updated for version 1.0.4
 
 You can contribute to the SLib in several ways. This repo is a place to discuss and collaborate!
 
