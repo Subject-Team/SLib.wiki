@@ -1,3 +1,4 @@
+> This page is updated for version 1.0.4
 
 Join our community to share your experiences, ask questions, and get support from other SLib users. 
 
