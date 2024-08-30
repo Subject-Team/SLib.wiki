@@ -1,3 +1,4 @@
+> This page is updated for version 1.0.4
 This page displays the detected bugs, their reasons and how to fix them.
 
 ## Deleted config plugin files
