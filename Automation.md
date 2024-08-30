@@ -1,3 +1,4 @@
+> This page is updated for version 1.0.4
 This page guides you to automate the use of SLib.
 
 ### Prerequisites:
