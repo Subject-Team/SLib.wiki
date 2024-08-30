@@ -1,3 +1,5 @@
+> This page is updated for version 1.0.4
+
 To start using SLib, follow these steps:
 
 ### Step1: Install SLib Main Script 
