@@ -7,6 +7,10 @@ After you have chosen your contribution type, go to the [contribution guide](htt
 
 Expand and modify project wiki pages.
 
+### Godot Documentation
+
+Collaborate on offline project documents.
+
 ### File Cleanup
 
 Find and report redundant and outdated files.
