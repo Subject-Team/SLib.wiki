@@ -1,6 +1,8 @@
 
 You can contribute to the SLib in several ways. This repo is a place to discuss and collaborate!
 
+After you have chosen your contribution type, go to the [contribution guide](https://github.com/Subject-Team/SLib/wiki/Contribute-guide).
+
 ### :lady_beetle: Issues
 [Issues](https://docs.github.com/en/github/managing-your-work-on-github/about-issues) are used to track tasks that contributors can help with.
 
@@ -16,3 +18,7 @@ If you have the ability to translate documents into another language, you can co
 ### :balance_scale: Site Policy
 
 If you find a typo in the site policy section, you can open a pull request to fix it.
+
+### :computer: Parallel development
+
+At the same time as the project is developed by your core team, create new capabilities.
