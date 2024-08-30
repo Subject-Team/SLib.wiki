@@ -1,3 +1,5 @@
+> This page is updated for version 1.0.4
+
 > [!NOTE]
 > Fast use need activate [Automation](https://github.com/Subject-Team/SLib/wiki/Automation).
 
