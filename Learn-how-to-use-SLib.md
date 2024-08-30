@@ -1,4 +1,6 @@
-SLib complete setup guide for Godot project.
+> This page is updated for version 1.0.4
+
+SLib complete setup guide for Godot projects.
 
 > [!NOTE]
 > Parameters in `%parameter_name%`, for use don't write `%`!
