@@ -32,6 +32,14 @@ Subject Library is a comprehensive library designed for the Godot game engine, a
 
 [Bug fix guid](https://github.com/Subject-Team/SLib/wiki/Bug-fix-guide)
 
+[Community and Support](https://github.com/Subject-Team/SLib/wiki/Community-and-Support)
+
+[Documentation](https://github.com/Subject-Team/SLib/wiki/Documentation)
+
 ### Step 4: Contribute
+
+[Types of contributions](https://github.com/Subject-Team/SLib/wiki/Types-of-contributions)
+
+[Contribute guide](https://github.com/Subject-Team/SLib/wiki/Contribute-guide)
 
 [Thanks](https://github.com/Subject-Team/SLib/wiki/Thanks)
