@@ -1,3 +1,5 @@
+> This page is updated for version 1.0.4
+
 [V1.0.4 - Stable](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
 
 [V1.0.3 - Stable](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-S)
