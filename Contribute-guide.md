@@ -2,6 +2,69 @@
 This guide is intended for new contributors. It teaches you the basics of project participation. By contributing, you can improve the project and use better versions of it in your applications. If you are a user reading this page, you can contribute to the bug report by posting a topic.
 See here for [Types of contributions](https://github.com/Subject-Team/SLib/wiki/Types-of-contributions)
 
+## Wiki
+
+In SLib, wikis are places used to maintain online documents, you can contribute to the project by developing them, but be sure to create an issue with a wiki tag before making changes.
+
+## Godot Documentation
+
+One of the ways to develop the project is to expand its offline documentation that can be used internally in Godot, you can modify them by creating Pull Requests or sending issues with the documentation tag.
+
+## File Cleanup
+
+One of the problems of the SLib project is the problems in Git, if you can optimize them, you can send an issue or pull request with the Git tag.
+
+## Welcome to new users
+
+New members need guidance, if you have enough experience with SLib you can help them, the best way is to look for issues taged "I am new". You can invite new users to SLib to join our community. You can also modify the direction of new users.
+
+## License
+
+If you come across an undefined issue with licenses, you can report it with an issue with the license tag.
+
+## Security Support
+
+Simple security tests are automatically performed on SLib, but you can perform additional tests and submit them with the security tag.
+
+## C# Support
+
+SLib is currently only available for GDScript, but to improve the code quality of all Godot users, which is the ultimate goal of SLib, we also need a C# version of it. If you are able to understand C# and GDScript at the same time, you can develop Help us with its C# version.
+
+## Submit Issues
+
+Issues are one of the best ways to get involved:
+* automation
+* bug
+* contribute
+* documentation
+* duplicate
+* education
+* enhancement
+* general
+* git
+* good first issue
+* help wanted
+* I am new
+* installation
+* invalid
+* license
+* question
+* security
+* wiki
+* wontfix
+
+## Discussions
+
+Discussions are a place for interaction in the SLib community, you can contribute to the development of the project by participating in the discussions.
+
+## Teach
+
+If you have enough experience and knowledge in SLib, you can help the project by teaching newbies.
+
+## Translations
+
+If you have translation skills, you can translate the documentation to help globalize SLib.
+
 ## Parallel development
 ### Basic setup
 These steps will help you setup with Godot and Github to start contributing your changes to this repository
