@@ -1,7 +1,9 @@
 # Start Contribute
 This guide is intended for new contributors. It teaches you the basics of project participation. By contributing, you can improve the project and use better versions of it in your applications. If you are a user reading this page, you can contribute to the bug report by posting a topic.
+See here for [Types of contributions](https://github.com/Subject-Team/SLib/wiki/Types-of-contributions)
 
-## Basic setup
+## Parallel development
+### Basic setup
 These steps will help you setup with Godot and Github to start contributing your changes to this repository
 1. Download [Godot](https://godotengine.org/download/) from their website or from [steam](https://store.steampowered.com/app/404790/Godot_Engine/).
 2. Create a [Github account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) if you do not already have one
@@ -9,7 +11,7 @@ These steps will help you setup with Godot and Github to start contributing your
 4. Fork this repositoy. See [this guide](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo?tool=webui) if you use git or [this guide](https://docs.github.com/en/desktop/adding-and-cloning-repositories/cloning-and-forking-repositories-from-github-desktop) if you use Github desktop (recommended)
 5. Clone your fork to your local computer if you haven't already. You can now launch Godot and [open the project](https://docs.godotengine.org/en/stable/tutorials/editor/project_manager.html#opening-and-importing-projects). If you're new to Godot, read their [getting started](https://docs.godotengine.org/en/stable/getting_started/step_by_step/index.html) guide.
 
-## Make your changes
+### Make your changes
 These steps show you how to make a simple change to the library
 1. Before you can start making changes, make a branch using [git](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-and-deleting-branches-within-your-repository) or [Github Desktop](https://docs.github.com/en/desktop/overview/getting-started-with-github-desktop#making-changes-in-a-branch) (recommended)
 2. Open the project in Godot if you haven't already
