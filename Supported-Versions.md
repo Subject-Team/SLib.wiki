@@ -1,3 +1,5 @@
+> This page is updated for version 1.0.4
+
 Due to the changes of Godot over time, SLib cannot support all its versions, therefore we announce the supported versions here:
 ## Godot Versions
 ### Minimum version: Godot v4.0.stable
