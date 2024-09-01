@@ -10,6 +10,7 @@ To start using SLib, follow these steps:
 1. **Get SLibConfig**: Download `SLibConfig.zip` from [releases](https://github.com/Subject-Team/SLib/releases).
 2. **Import Plugin**: Open your project, go to `AssetLib`, click on `Import...` and import `SLibConfig.zip` file.
 3. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLibConfig` status to enable.
+4. **Remove Plugin Zip**: Now you can remove `SLibConfig.zip`.
 
 ### Step3: Activate Automation
 See [here](https://github.com/Subject-Team/SLib/wiki/Automation) for set up automation.
