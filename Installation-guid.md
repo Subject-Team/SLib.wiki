@@ -17,7 +17,7 @@ See [here](https://github.com/Subject-Team/SLib/wiki/Automation) for set up auto
 
 ### Step4: Finishing Installation
 1. **Reload Project**: To apply changes use `Project > Reload Current Project`.
-2. **Check Plugin**: Go to `Project > Project Settings > General` and search `SLib/`, if you have settings in `SLib/` plugin installed.
+2. **Check Plugin**: Go to `Project > Project Settings > General` and search `SLib/`, if you have settings in `SLib/` plugin installed. (If you haven't `SLib/` run your project with `F6` and try again)
 3. **Check Script**: Open a GDScript file and paste this code in the file and wait a few moments, if you do not receive an error, the installation is complete, and you can erase the code:
 ```gdscript
 func _ready():
