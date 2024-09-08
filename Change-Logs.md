@@ -6,6 +6,7 @@
 - Add get_local_ip function
 - Add region manager
 - Update plugin
+- Add default fast-load
 
 [1.0.4](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
 - Add CustomSort function.
