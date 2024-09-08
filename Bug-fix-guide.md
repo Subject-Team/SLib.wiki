@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
 This page displays the detected bugs, their reasons and how to fix them.
 
