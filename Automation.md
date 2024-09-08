@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
 This page guides you to automate the use of SLib.
 
@@ -16,124 +16,104 @@ Go to Project > Project Settings > Plugins and enable GDScriptMacros.
 
 Replace the file `res://addons/GDScriptMacros/macros.txt` with the `macros.txt` file specific to SLib. [Download from releases](https://github.com/Subject-Team/SLib/releases)
 
-Save file and reload project. (Use Project > Reload Current Project)
+Save file and reload project. (Use `Project > Reload Current Project`)
 
 ### Step 3: Test automation
 
-Open a GDScript file and type `Save "SLib" in "res://SLibTest.Save"` and press enter to run automation!
+Open a GDScript file and type `save "SLib" in "res://SLibTest.Save"` and press enter to run automation!
 
 #### Default macros
 
-`Appear %object%` to `SLib.Appear(%object%)`
+`appear %object%` to `SLib.appear(%object%)`
 
-`Backup %file%` to `SLib.BackupFile(%file%)`
+`backup %file%` to `SLib.backup_file(%file%)`
 
-`Disappear %object%` to `SLib.Disappear(%object%)`
+`backup %file% GFL` to `SLib.backup_file(SLib.get_path(%file%))`
 
-`Exit` or `Close` to `SLib.Exit()`
+`cast ray %from% %to% %exclude% %world%` to `SLib.cast_ray_between_points(%from%, %to%, %exclude%, %world%)`
 
-`Find %child_type% Child in %parent%` to `SLib.FindChildOfClass(%parent%, %child_type%)`
+`sort %array% by %pattern%` to `SLib.patterned_sort(%array%, %pattern%)`
 
-`FPath %path%` to `SLib.FullPath(%path%)`
+`disappear %object%` to `SLib.disappear(%object%)`
 
-`GetLog` to `SLib.GetLog()`
+`exit` or `close` or `quit` to `SLib.exit()`
 
-`GetPS %ps_path%` to `SLib.GetProjectSetting(%ps_path%)`
+`exp decay %a% %b% %decay% %delta% ` to `SLib.exp_decay(%a%, %b%, %decay%, %delta%)`
 
-`GoScene %name%` to `SLib.GoToScene(%name%)`
+`file %file_name%` to `SLib.file_path(%file_name%)`
 
-`Load %path%` to `SLib.LoadFile(%path%)`
+`find %child_type% in %parent%` to `SLib.find_child_of_class(%parent%, %child_type%)`
 
-`Merge %array1% and %array2%` to `SLib.MergeUnique(%array1%, %array2%)`
+`full path %path%` to `SLib.full_path(%path%)`
 
-`Open %uri%` to `SLib.OSOpen(%uri%)`
+`get ip` to `SLib.get_local_ip()`
 
-`Pause` to `SLib.PauseChange(true)`
+`get_log` to `SLib.get_log()`
 
-`Unpause` to `SLib.PauseChange(false)`
+`get ps %ps_path%` to `SLib.get_project_setting(%ps_path%)`
 
-`Pause = %arg%` to `SLib.PauseChange(%arg%)`
+`go to scene %name%` to `SLib.change_scene(%name%)`
 
-`Reload` to `SLib.Reload()`
+`change scene %name%` to `SLib.change_scene(%name%)`
 
-`RDict %dict%` to `SLib.ReverseDict(%dict%)`
+`scene %name%` to `SLib.change_scene(%name%)`
 
-`Save %var% in %path%` to `SLib.SaveFile(%path%, %var%)`
+`go to scene %name% in %folder%` to `SLib.change_scene(%name%, %folder%)`
 
-`SaveLog %log%` to `SLib.SaveLog(%log%)`
+`change scene %name% in %folder%` to `SLib.change_scene(%name%, %folder%)`
 
-`Alert %text%` to `SLib.SendAlert(%text%)`
+`scene %name% in %folder%` to `SLib.change_scene(%name%, %folder%)`
 
-`Error` to `SLib.SendError()`
+`load %path%` to `SLib.load_file(%path%)`
 
-`Error %error%` to `SLib.SendError(%error%)`
+`advanced_load %variable%` to `%variable% = SLib.load_file(SLib.file_path("%variable%"))`
 
-`Warning` to `SLib.SendWarning()`
+`merge %array1% and %array2%` to `SLib.merge_unique(%array1%, %array2%)`
 
-`Warning %warning%` to `SLib.SendWarning(%warning%)`
+`open %uri%` to `SLib.os_open(%uri%)`
 
-`Set %var% for %path% PS` to `SLib.SetProjectSetting(%path%, %var%)`
+`change pause` to `SLib.change_pause()`
 
-`Wait %time%` to `await SLib.Wait(%time%)`
+`pause` to `SLib.change_pause(true)`
 
-`expDecay %arg1% %arg2% %decay% %delta% ` to `SLib.expDecay(%arg1%, %arg2%, %decay%, %delta%)`
+`unpause` to `SLib.change_pause(false)`
+
+`pause = %arg%` to `SLib.change_pause(%arg%)`
+
+`reload` to `SLib.reload()`
+
+`reverse dict %dict%` to `SLib.reverse_dict(%dict%)`
+
+`save %var% in %path%` to `SLib.save_file(%path%, %var%)`
+
+`save %var% in %path% GFL` to `SLib.save_file(SLib.file_path(%path%), %var%)`
+
+`save %var%` to `SLib.save_file(SLib.file_path("%var%"), %var%)`
+
+`save log %log%` to `SLib.save_log(%log%)`
+
+`alert %text%` to `SLib.send_alert(%text%)`
+
+`alert %text% %title%` to `SLib.send_alert(%text%, %title%)`
+
+`error` to `SLib.send_error()`
+
+`error %error%` to `SLib.send_error(%error%)`
+
+`error %error% from %from%` to `SLib.send_error(%error%, %from%)`
+
+`warning` to `SLib.send_warning()`
+
+`warning %warning%` to `SLib.send_warning(%warning%)`
+
+`warning %warning% from %from%` to `SLib.send_warning(%warning%, %from%)`
+
+`set %var% for %path% ps` to `SLib.set_project_setting(%path%, %var%)`
+
+`wait %time%` to `await SLib.wait(%time%)`
 
 ### Step 4: Personalization automation (optional)
 
 If you want to customize the macros, use this text:
 
 in Godot's Script Editor write a macro and execute it by moving your caret cursor off the line. Press Enter or Right-arrow-key to do this easily without having code completion interfere. Keep in mind if the macro has arguments then you need to match the same number of words for it to execute. Lines that begin with [macro] determine what you must write inside of Godot for the macro to execute (excluding the "[macro]" prefix) Subsequent lines after the [macro] line determine the resulting text that is placed upon executing the macro. This includes blank lines too. In the [macro] line, subsequent words (encased in % if you want) determine the arguments for replacement words in the resulting text. For example; if the macro is "[macro] test %argument57%" but in Godot you write "test hello", all occurences of the resulting text's %argument57% will be replaced with "hello".
-
-### Recommended macros
-
-#### Fast Load
-If you save file locations in `FileLocation_%var_name%` format, you can use FastLoad:
-```
-# GDScript file
-
-...
-
-var FileLocation_PlayerName = "res://PlayerName.save"
-var PlayerName = "Player 1"
-
-...
-
-```
-```
-# macros.txt
-
-...
-
-[macro] FastLoad %arg%
-%arg% = SLib.LoadFile(FileLocation_%arg%)
-
-...
-
-```
-For use automation type `FastLoad PlayerName` to `PlayerName = SLib.LoadFile(FileLocation_PlayerName)`
-
-#### Fast Save
-If you save file locations in `FileLocation_%var_name%` format, you can use FastLoad:
-```
-# GDScript file
-
-...
-
-var FileLocation_PlayerName = "res://PlayerName.save"
-var PlayerName = "Player 1"
-
-...
-
-```
-```
-# macros.txt
-
-...
-
-[macro] Save %arg%
-SLib.SaveFile(FileLocation_%arg%, %arg%)
-
-...
-
-```
-For use automation type `Save PlayerName` to `SLib.SaveFile(FileLocation_PlayerName, PlayerName)`
