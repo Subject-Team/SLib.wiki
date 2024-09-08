@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
 # Welcome to the SLib Wiki
 
