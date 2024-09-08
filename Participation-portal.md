@@ -1,3 +1,5 @@
+> This page is updated for version 1.0.5
+
 This is the place to keep links related to participation.
 
 ## Suggest or change shortcuts
