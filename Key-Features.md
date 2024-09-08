@@ -10,4 +10,5 @@
   - `SetProjectSetting()` and `GetProjectSetting()`: For managing project settings.
   - `SaveFile()` and `LoadFile()`: For file operations.
   - `SendError()`, `SendWarning()`, and `SendAlert()`: For error and alert handling1.
+
 These features make SLib a powerful and efficient tool for Godot developers, simplifying many common tasks and improving code quality.
