@@ -1,9 +1,10 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
 [snipercup](https://github.com/snipercup) for:
 - Add MergeUnique function
 - Remove FullUnique parameter from MergeUnique
 - SLib config advice
+- Add CastRayBetweenPoints function
 
 [gertkeno](https://forum.godotengine.org/u/gertkeno/summary) for:
 - Add FindChildOfClass function
