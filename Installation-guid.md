@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
 To start using SLib, follow these steps:
 
@@ -13,7 +13,7 @@ To start using SLib, follow these steps:
 4. **Remove Plugin Zip**: Now you can remove `SLibConfig.zip`.
 
 ### Step3: Activate Automation
-See [here](https://github.com/Subject-Team/SLib/wiki/Automation) for set up automation.
+See [here](https://github.com/Subject-Team/SLib/wiki/Automation) for set up automation system.
 
 ### Step4: Finishing Installation
 1. **Reload Project**: To apply changes use `Project > Reload Current Project`.
