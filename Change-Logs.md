@@ -1,7 +1,11 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
-1.0.5 (Not published)
+[1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-B1)
 - Apply GDScript Style Guide
+- Add cast_ray_between_points function
+- Add get_local_ip function
+- Add region manager
+- Update plugin
 
 [1.0.4](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
 - Add CustomSort function.
