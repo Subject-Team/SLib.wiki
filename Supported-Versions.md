@@ -11,4 +11,5 @@ This version is the last version in which SLib can be used, no bugs have been fo
 ## Platforms
 ### Recommended: Windows / Linux
 ### Checked: MacOS
-### Not Checked: Android / Web
+### Not Checked: Android
+### Not Supported: Web(Can't load plugin)
