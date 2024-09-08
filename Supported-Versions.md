@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
 Due to the changes of Godot over time, SLib cannot support all its versions, therefore we announce the supported versions here:
 ## Godot Versions
