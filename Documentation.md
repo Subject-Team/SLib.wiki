@@ -1,6 +1,6 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
-**Godot Documetation**: Install project, press F1 and search `SLib` to see docs.
+**Godot Documentation**: Install project, press F1 and search `SLib` to see docs.
 
 **GitHub Documentation**: For detailed documentation and examples, visit our [GitHub repository](https://github.com/Subject-Team/SLib).
 
