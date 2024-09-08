@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
 - **Ease of Installation**: SLib is very easy to install. Simply save the SLib.gd file in the root directory of your project and add it to the AutoLoad settings in Godot1.
 - **Code Readability**: SLib helps make unreadable code readable quickly. It replaces complex and incomprehensible parts with useful and comprehensible expressions1.
