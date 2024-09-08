@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.4
+> This page is updated for version 1.0.5
 
 SLib complete setup guide for Godot projects.
 
@@ -38,19 +38,20 @@ Now write the name of your file path in the `New Key` section and specify its pa
 
 Finally click on `Add Key/Value Pair` option to add your file path, you can have any number of file path.
 
-To use your file path, just use `SLib.GetPath(%key%)`, this is the key you specified in the project settings. Now you can use this function instead of your filepath.
+To use your file path, just use `SLib.file_path(%key%)`, this is the key you specified in the project settings. Now you can use this function instead of your filepath.
 
-We recommend that you use the corresponding variable name for your file path key that holds the file value, this way you can use SLib's advanced features in addition to increasing the readability of your code.
+> [!TIP]
+> We recommend that you use the corresponding variable name for your file path key that holds the file value, this way you can use SLib's advanced features in addition to increasing the readability of your code.
 
 ### File Path Converter In SLib
 
 In Godot, files are addressed locally, sometimes we need to get their full path, SLib has a function to convert local addresses to global:
 
-`FPath %local_path%`
+`full path %local_path%`
 
 Or you can use the full function:
 
-`SLib.FullPath(%local_path%)`
+`SLib.full_path(%local_path%)`
 
 ### SLib File Communication System
 
@@ -68,7 +69,7 @@ SLib allows you to get your variables from files in the shortest time, to use th
 
 If you have done these two things, you can use **SLib Advanced Load** like this:
 
-`AdvanceLoad %variable_name%`
+`advance_load %variable_name%`
 
 This will automatically load your variable from the corresponding file.
 
@@ -76,40 +77,40 @@ This will automatically load your variable from the corresponding file.
 
 You can also use **SLib Advanced Save** if you set your filepath key to have the same name as its corresponding variable, this line shows how to use it:
 
-`Save %variable_name%`
+`save %variable_name%`
 
 #### Fast Load
 
 If you can't use Advanced Load, you can still use Fast Load, this feature eliminates the need to write the entire load code and is a bit faster:
 
-`Load %file_path%`
+`load %file_path%`
 
 > [!NOTE]
 > This line returns only the contents of the file, to store the contents of the file in a variable type the line, press the `right arrow` key on the keyboard, before `SLib.LoadFile...` add the variable name and the `=` sign.
 
 #### Fast Save
 
-`Save %variable% in %full_path%`
+`save %variable% in %file_path%`
 
 This property will store your variable in the desired file, but if you are using SLib Global File Locations you should use it like this:
 
-`Save %variable% in %path_key% GFL`
+`save %variable% in %path_key% GFL`
 
 #### Fast Backup
 
 Fast Backup creates a backup of the target file and saves it next to the original file with the default suffix specified in the project settings.
 
-`Backup %full_path%`
+`backup %file_path%`
 
 If you are using SLib Global File Locations:
 
-`Backup %path_key% GFL`
+`backup %path_key% GFL`
 
 #### Simple Load
 
 The simplest way to work with files is to call functions directly, which requires writing the entire code:
 
-`SLib.LoadFile(%full_path%)` or `SLib.LoadFile(SLib.GetPath(%path_key%))`
+`SLib.load_file(%full_path%)` or `SLib.load_file(SLib.file_path(%path_key%))`
 
 > [!NOTE]
 > This line returns only the contents of the file, to store the contents of the file in a variable type the line, before `SLib.LoadFile...` add the variable name and the `=` sign.
@@ -118,23 +119,23 @@ The simplest way to work with files is to call functions directly, which require
 
 Saves the variable to the target file, creating it if the file does not exist.
 
-`SLib.SaveFile(%full_path%, %variable%)` or `SLib.SaveFile(SLib.GetPath(%path_key%), %variable%)`
+`SLib.save_file(%full_path%, %variable%)` or `SLib.save_file(SLib.file_path(%path_key%), %variable%)`
 
 #### Simple Backup
 
 Creates a backup file like Fast Backup.
 
-`SLib.BackupFile(%full_path%)` or `SLib.BackupFile(SLib.GetPath(%path_key%))`
+`SLib.backup_file(%full_path%)` or `SLib.backup_file(SLib.file_path(%path_key%))`
 
 ## Step 3: Manage Tweens By SLib
 
 SLib provides functions for managing tweens:
 - Appear
   This function shows an object and creates an animation to change its color.
-  To use it: `Appear %object%`
+  To use it: `appear %object%`
 - DisAppear
   This function creates an animation to make an object disappear by changing its color to transparent.
-  To use it: `Disappear %object%`
+  To use it: `disappear %object%`
 
 If you wrote your code before installing SLib, you should know that these functions replace `object.show()` and `object.hide()`, so we recommend that you replace them.
 
@@ -148,11 +149,11 @@ Patterns are like simple arrays, except that each object can be used only once, 
 
 To sort by pattern; Just pass the Scrambled Array and pattern and the program will return the sorted array.
 
-`Sort %scramble_array% by %pattern%`
+`sort %scramble_array% by %pattern%`
 
 Or you can use the full function:
 
-`SLib.CustomSort(%scrambled_array% by %pattern%)`
+`SLib.patterned_sort(%scrambled_array% by %pattern%)`
 
 ### Unique Merger
 
@@ -160,9 +161,9 @@ This function combines two arrays and only adds items from the second array to t
 
 Example:
 ```
-var myarray1: Array = [1,2,3,4]
-var myarray2: Array = [3,4,5,6]
-var merged_array: Array = SLib.MergeUnique(myarray1,myarray2)
+var my_array1: Array = [1,2,3,4]
+var my_array2: Array = [3,4,5,6]
+var merged_array: Array = SLib.merge_unique(my_array1, my_array2)
 print(merged_array) #prints [1,2,3,4,5,6]
 ```
 
@@ -170,7 +171,12 @@ print(merged_array) #prints [1,2,3,4,5,6]
 > This function only holds unique values, so if there is a duplicate in the first array, it will be removed.
 
 > [!TIP]
-> You can also use this function to make an array unique by merging it with `[]`.
+> You can also use this function to make an array unique by merging it with `[]`:
+> ```
+> var my_array: Array = [1,2,3,3,5,2]
+> my_array = SLib.merge_unique(my_array, [])
+> print(my_array) #prints [1,2,3,5]
+> ```
 
 ## Step 5: Manage Scenes with SLib
 
@@ -182,64 +188,65 @@ Switching between scenes in SLib is much easier, just type the name of the scene
 
 If you save your `.tscn` files in the `res://Scene/` path (The folder you selected in `Project > Project Settings > SLib > Defaults > ScenesFolder`), just put the target file name:
 
-`GoScene %scene_name%`
+`go to scene %scene_name%` or `change scene %scene_name%` or `scene %scene_name%`
 
 Or you can use the full function:
 
-`SLib.GoToScene(%scene_name%)`
+`SLib.change_scene(%scene_name%)`
 
 #### 2- Root folder
 
 If you save `.tscn` files in `res://`, use the Folder parameter and set it to `/root`:
 
-`GoScene %scene_name% in "/root"` or `SLib.GoToScene(%scene_name%, "/root")`
+`change scene %scene_name% in "/root"` or `SLib.change_scene(%scene_name%, "/root")`
 
 #### 3- Custom folder
 
 You can also choose the folder where you saved your scene:
 
-`GoScene %scene_name% in %folder_name%` or `SLib.GoToScene(%scene_name%, %folder_name%)`
+`change scene %scene_name% in %folder_name%` or `SLib.change_scene(%scene_name%, %folder_name%)`
 
 You can also call nested folders, for example can set %folder_name% to: `Scenes/Old Files`
 
 ### Reload Scene
 
-In SLib you can reload the scene just by writing Reload:
-
-`Reload`
-
+In SLib you can reload the scene just by writing reload:
+```
+reload
+```
 Or you can use the full function:
-
-`SLib.Reload()`
+```
+SLib.reload()
+```
 
 ### Close Application
 
 Closing the program in SLib is very fast:
 
-`Exit` or `Close` or `Quit`
+`exit` or `close` or `quit`
 
 Or you can use the full function:
 
-`SLib.Exit()`
+`SLib.exit()`
 
 You can also use a custom exit code:
 
-`SLib.Exit(3)`
+`SLib.exit(3)`
 
 ## Step 6: Manage Nodes Using SLib
 
 ### Find Child By Class
 SLib can find the first child of a given class,  does not find class_name declarations:
 
-`Find %class_name% Child in %parent_node%`
+`find %class_name% in %parent_node%`
 
 Or you can use the full function:
 
-`SLib.FindChildOfClass(%target_node%, %type_name%)`
+`SLib.find_child_of_class(%target_node%, %type_name%)`
 
 You can also search for a child in Nod's Descendants:
 
-`SLib.FindChildOfClass(%target_node%, %type_name%, true)`
+`SLib.find_child_of_class(%target_node%, %type_name%, true)`
 
 ## Step 7: Save And Receive Logs With SLib
 
@@ -251,13 +258,13 @@ The log file will be saved in the location specified in the project settings.
 
 You can save anything as a log, which allows you to add new functionality to Godot's default logs.
 
-`Save Log %log_value%` or `SLib.SaveLog(%log_value%)`
+`save log %log_value%` or `SLib.save_log(%log_value%)`
 
 ### See Logs
 
 To view the logs, you can use the print() command or open them in Godot, because the log file is encrypted and readable only by Godot.
 
-`GetLog` or `SLib.GetLog()` return saved log.
+`get log` or `SLib.get_log()` return saved log.
 
 ## Step 8: Using Project Settings With SLib
 
@@ -267,21 +274,21 @@ You can change or get set values ​​for your program with the help of project
 
 Getting project settings in SLib is done like this:
 
-`GetPS %target_setting_path%`
+`get ps %target_setting_path%`
 
 Or you can use the full function:
 
-`SLib.GetProjectSetting(%target_setting_path%)`
+`SLib.get_project_setting(%target_setting_path%)`
 
 ### Change Project Settings
 
 You can also change the project settings through the code:
 
-`Set %value% for %target_setting_path% PS`
+`set %value% for %target_setting_path% ps`
 
 Or you can use the full function:
 
-`SLib.SetProjectSetting(%target_setting_path%, %value%`
+`SLib.set_project_setting(%target_setting_path%, %value%)`
 
 ## Step 9: Communication With Operating System Using SLib
 
@@ -290,21 +297,21 @@ Or you can use the full function:
 SLib allows you to access File Explorer, open web pages in a browser, or send an email to a specific email account using just one line.
 
 To open files in File Explorer:
-`Open %file_path%`
+`open %file_path%`
 
 To open web pages in a browser:
-`Open %url%`
+`open %url%`
 
 To send an email to a specific account:
 
-`Open "mailto:%target_email_account%"`
+`open "mailto:%target_email_account%"`
 
 Full function:
 
-`SLib.OSOpen(%uri%)`
+`SLib.os_open(%uri%)`
 
 > [!IMPORTANT]
-> Open files in File Explorer only works with globalized path, Use `SLib.FullPath(%file_path%)` to convert a `res://` or `user://` path into a system path for use with this method.
+> Open files in File Explorer only works with globalized path, Use `SLib.full_oath(%file_path%)` to convert a `res://` or `user://` path into a system path for use with this method.
 
 > [!NOTE]
 > Use `String.uri_encode()` to encode characters within URLs in a URL-safe, portable way. This is especially required for line breaks. Otherwise, function may not work correctly in a project exported to the Web platform. 
@@ -322,15 +329,15 @@ SLib can auto change get_tree().paused, if true, the SceneTree is paused. Doing 
 
 To automatically change the pause state:
 
-`Change Pause` or `SLib.PauseChange()`
+`change pause` or `SLib.change_pause()`
 
 To pause:
 
-`Pause` or `Pause = true` or `SLib.ChangePause(true)`
+`pause` or `pause = true` or `SLib.change_pause(true)`
 
 To unpause:
 
-`Unpause` or `Pause = false` or `SLib.ChangePause(false)`
+`unpause` or `pause = false` or `SLib.change_pause(false)`
 
 ## Step 11: SLib Dictionary Tools
 
@@ -338,11 +345,11 @@ To unpause:
 
 SLib has a function that reverses the key-value pairs in a dictionary:
 
-`RDict %target_dictonary%`
+`reverse dict %target_dictonary%`
 
 Or you can use the full function:
 
-`SLib.ReverseDict(%target_dictionary%)`
+`SLib.reverse_dict(%target_dictionary%)`
 
 > [!NOTE]
 > This function only returns the inverted dictionary, and to apply the change to the target dictionary, you must use `%target_dictionary% = ` at the beginning of it!
@@ -353,11 +360,11 @@ Or you can use the full function:
 
 SLib has a system that displays a modal dialog box using the host OS' facilities with alert text and title:
 
-`Alert %alert_text%` or `Alert %alert_text% %alert_title%`
+`alert %alert_text%` or `alert %alert_text% %alert_title%`
 
 Or you can use the full function:
 
-`SLib.SendAlert(%alert_text%)` or `SLib.SendAlert(%alert_text%, %alert_title%)`
+`SLib.send_alert(%alert_text%)` or `SLib.send_alert(%alert_text%, %alert_title%)`
 
 If you do not select a value for alert title, SLib will use the default value set in the project settings.
 
@@ -365,11 +372,11 @@ If you do not select a value for alert title, SLib will use the default value se
 
 SLib allows you to easily send an error to the editor:
 
-`Error` or `Error %error_text%` or `Error %error_text% from %error_sender%`
+`error` or `error %error_text%` or `error %error_text% from %error_sender%`
 
 Or you can use the full function:
 
-`SLib.SendError()` or `SLib.SendError(%error_text%)` or `SLib.SendError(%error_text%, %error_sender%)`
+`SLib.send_error()` or `SLib.send_error(%error_text%)` or `SLib.send_error(%error_text%, %error_sender%)`
 
 If you do not select a value for error text, SLib will use the default value set in the project settings.
 
@@ -379,11 +386,11 @@ If you do not select a value for error sender, SLib will use the "Debugger".
 
 SLib allows you to easily send a warning to the editor:
 
-`Warning` or `Warning %warning_text%` or `Warning %warning_text% from %warning_sender%`
+`warning` or `warning %warning_text%` or `warning %warning_text% from %warning_sender%`
 
 Or you can use the full function:
 
-`SLib.SendWarnign()` or `SLib.SendWarning(%warning_text%)` or `SLib.SendWarning(%warning_text%, %warning_sender%)`
+`SLib.send_warnign()` or `SLib.send_warning(%warning_text%)` or `SLib.send_warning(%warning_text%, %warning_sender%)`
 
 If you do not select a value for warning text, SLib will use the default value set in the project settings.
 
@@ -393,11 +400,11 @@ If you do not select a value for warning sender, SLib will use the "Debugger".
 
 SLib makes it easier for you to create delays in your program and the asynchronous programming process because it provides a faster way to use it:
 
-`Wait %delay_time%`
+`wait %delay_time%`
 
 Or you can use the full function:
 
-`await SLib.Wait(%delay_time%)`
+`await SLib.wait(%delay_time%)`
 
 > [!NOTE]
 > You must write `await` at the beginning of this line for it to work!
@@ -406,17 +413,41 @@ Or you can use the full function:
 
 For time-based smooth interpolation there is a frame-dependant function in SLib:
 
-`expDecay %float_1% %float_2% %decay% %delta%`
+`exp_decay %float_1% %float_2% %decay% %delta%`
 
 Or you can use the full function:
 
-`SLib.expDecay(%float_1%, %float_2%, %decay%, %delta%)`
+`SLib.exp_decay(%float_1%, %float_2%, %decay%, %delta%)`
 
 > [!TIP]
-> Set `Decay` to 1-25 for a good range of values
+> Set `decay` to 1-25 for a good range of values
 
+## Step 15: SLib Ray Cast
 
-## Step 15: The End!
+SLib can cast a ray and return the raycast result:
+
+`cast ray %from% %to% %exclude% %world%` or `SLib.cast_ray_between_points(%from%, %to%, %exclude%, %world%)`
+
+Example usage:
+```
+var start_pos = player.global_transform.origin
+var end_pos = target.global_transform.origin
+var exclude = [self, player]
+var world = get_world_3d()
+var result = SLib.cast_ray_between_points(start_pos, end_pos, exclude, world)
+if result.size() != 0:
+  print("Ray hit: ", result.collider)
+else:
+  print("No collision detected.")
+```
+
+## Step 16: IP Manage In SLib
+
+SLib can find the local IP address of the operating system:
+
+`get ip` or `SLib.get_local_ip()`
+
+## Step 17: The End!
 
 You've learned how to use SLib, now you're ready to make the most of it.
 
