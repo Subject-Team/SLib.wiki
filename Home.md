@@ -6,7 +6,13 @@
 
 Subject Library is a comprehensive library designed for the Godot game engine, aimed at enhancing its capabilities in a more streamlined and efficient manner. This library offers a collection of pre-written, standardized codes that cater to various needs in game development, making it easier for developers to implement complex functionalities without starting from scratch.
 
-## [Fast Getting Started](https://github.com/Subject-Team/SLib/wiki/Fast-Start)
+## Fast Getting Started
+
+You can use SLib in only 2 steps:
+
+[Step 1: Installation](https://github.com/Subject-Team/SLib/wiki/Installation-guid)
+
+[Step 2: Learn & Use](https://github.com/Subject-Team/SLib/wiki/Learn-how-to-use-SLib)
 
 ## Default Getting Started
 
