@@ -1,5 +1,8 @@
 > This page is updated for version 1.0.5
 
+> [!NOTE]
+> This guide is written for version `1.0.5` and may not be accurate for other versions; for installing other versions, check the [reversions](https://github.com/Subject-Team/SLib/wiki/Installation-guid/_history).
+
 To start using SLib, follow these steps:
 
 ### Step1: Install SLib Main Script 
