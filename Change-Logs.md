@@ -1,46 +1,62 @@
 > This page is updated for version 1.0.5
 
+> [!TIP]
+> |Symbol|Concept  |
+> |------|---------|
+> |(F)   |Function |
+> |(P)   |Parameter|
+> |(M)   |Macro    |
+> |(Fi)  |File     |
+
 1.0.6 (Not published)
-- Move SLib.gd to plugin folder
-- Automatic addition and removal of autoload
-- Add is_word_ok function
+|New                                       |Edit                                                      |Update|Remove|Documentation|Bug Fix|Other|
+|------------------------------------------|----------------------------------------------------------|------|------|-------------|-------|-----|
+|Automatic addition and removal of autoload|~~(Fi)"res://SLib.gd"~~ to (Fi)"res://addons/SLib/SLib.gd"|      |      |             |       |     |
+|(F)is_word_ok                             |                                                          |      |      |             |       |     |
+|(F)save_config_file                       |                                                          |      |      |             |       |     |
+|(F)load_config_file                       |                                                          |      |      |             |       |     |
+|(F)backup_config_file                     |                                                          |      |      |             |       |     |
+|(F)save_json_file                         |                                                          |      |      |             |       |     |
+|(F)load_json_file                         |                                                          |      |      |             |       |     |
+|(F)backup_json_file                       |                                                          |      |      |             |       |     |
 
 [1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-B1)
-- Apply GDScript Style Guide
-- Add cast_ray_between_points function
-- Add get_local_ip function
-- Add region manager
-- Update plugin
-- Add default fast-load
+|New                       |Edit|Update|Remove|Documentation|Bug Fix|Other                     |
+|--------------------------|----|------|------|-------------|-------|--------------------------|
+|(F)cast_ray_between_points|    |Plugin|      |             |       |Apply GDScript Style Guide|
+|(F)get_local_ip           |    |      |      |             |       |Add region manager        |
+|(M)fast-load              |    |      |      |             |       |                          |
 
 [1.0.4](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
-- Add CustomSort function
-- Add GetPath function
+|New          |Edit|Update|Remove|Documentation|Bug Fix|Other|
+|-------------|----|------|------|-------------|-------|-----|
+|(F)CustomSort|    |      |      |             |       |     |
+|(F)GetPath   |    |      |      |             |       |     |
 
 [1.0.3](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-S)
-- Add FindChildOfClass function
-- Add expDecay function
-- Write types
-- Error and Warning functions update
-- Add Appear function
-- Add Disapear function
-- Add PauseChange function
-- Create SLibConfig plugin
-- Remove FullUnique parameter from MergeUnique
+|New                |Edit|Update        |Remove                         |Documentation|Bug Fix|Other      |
+|-------------------|----|--------------|-------------------------------|-------------|-------|-----------|
+|(F)FindChildOfClass|    |(F)SendError  |(P)FullUnique in (F)MergeUnique|             |       |Write types|
+|(F)expDecay        |    |(F)SendWarning|                               |             |       |           |
+|(F)Appear          |    |              |                               |             |       |           |
+|(F)Disappear       |    |              |                               |             |       |           |
+|(F)PauseChange     |    |              |                               |             |       |           |
+|SLibConfig plugin  |    |              |                               |             |       |           |
 
-[1.0.2:](https://github.com/Subject-Team/SLib/releases/tag/1.0.2-S)
-- Add MergeUnique function
+# [1.0.2:](https://github.com/Subject-Team/SLib/releases/tag/1.0.2-S)
+|New           |Edit|Update|Remove|Documentation|Bug Fix|Other|
+|--------------|----|------|------|-------------|-------|-----|
+|(F)MergeUnique|    |      |      |             |       |     |
 
-[1.0.1:](https://github.com/Subject-Team/SLib/releases/tag/1.0.1-S)
-- Rename OSDefaultOpen function to OSOpen
-- Rename Variable parameter to Value in SetProjectSetting function
-- Adding parameter type to code
-- Optimize SendError and SendWarning functions
-- Add documentation
-- Fix executable path bug in FullPath
+# [1.0.1:](https://github.com/Subject-Team/SLib/releases/tag/1.0.1-S)
+|New|Edit                                                                   |Update        |Remove|Documentation|Bug Fix    |Other                |
+|---|-----------------------------------------------------------------------|--------------|------|-------------|-----------|---------------------|
+|   |**Function name:** ~~(F)OSDefaultOpen~~ to (F)OSOpen                   |(F)SendError  |      |**New:** All |(F)FullPath|Write parameter types|
+|   |**Parameter name:** ~~(P)Variable~~ to (P)Value in (F)SetProjectSetting|(F)SendWarning|      |             |           |                     |
 
-[1.0.0:](https://github.com/Subject-Team/SLib/releases/tag/1.0.0-S)
-- Created the code
+# [1.0.0:](https://github.com/Subject-Team/SLib/releases/tag/1.0.0-S)
+|New|Edit|Update|Remove|Documentation|Bug Fix|Other|
+|---|----|------|------|-------------|-------|-----|
 
 
 
