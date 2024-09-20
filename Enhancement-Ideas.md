@@ -87,8 +87,8 @@ Since SLib is a library that aims to provide various features, here's a ready-ma
 | Road Mapping    | Done        |
 | Developing      | Done        |
 | Bug Fix         | Started...  |
-| Write Docs      | Started...  |
-| Merging         | Not Started |
+| Write Docs      | Done        |
+| Merging         | Started...  |
 
 # Modifier
 
