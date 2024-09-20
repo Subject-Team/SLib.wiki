@@ -19,3 +19,6 @@
 
 [AlexanderLife](https://forum.godotengine.org/u/AlexanderLife) for:
 - Add ReverseDict function
+
+[Rockgem](https://github.com/rockgem)
+- Reference for is_word_ok function 
