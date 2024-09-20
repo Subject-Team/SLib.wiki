@@ -21,4 +21,9 @@
 - Add ReverseDict function
 
 [Rockgem](https://github.com/rockgem)
-- Reference for is_word_ok function 
+- Reference for is_word_ok function
+
+[AnidemDex](https://forum.godotengine.org/u/AnidemDex)
+- Reference for Config files support
+- Reference for JSON files support
+- Reference for Resource files support
