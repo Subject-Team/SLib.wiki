@@ -84,10 +84,10 @@ Since SLib is a library that aims to provide various features, here's a ready-ma
 | Step            | Status      |
 |-----------------|-------------|
 | Licence Confirm | Done        |
-| Road Mapping    | Not Started |
-| Developing      | Not Started |
-| Bug Fix         | Not Started |
-| Write Docs      | Not Started |
+| Road Mapping    | Done        |
+| Developing      | Done        |
+| Bug Fix         | Started...  |
+| Write Docs      | Started...  |
 | Merging         | Not Started |
 
 # Modifier
