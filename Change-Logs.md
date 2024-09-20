@@ -1,5 +1,9 @@
 > This page is updated for version 1.0.5
 
+1.0.6 (Not published)
+- Move SLib.gd to plugin folder
+- Automatic addition and removal of autoload
+
 [1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-B1)
 - Apply GDScript Style Guide
 - Add cast_ray_between_points function
