@@ -107,7 +107,7 @@ Since SLib is a library that aims to provide various features, here's a ready-ma
 
 # Asset Reference
 
-- Reference: [Godot Modifier](https://github.com/nezvers/Godot_library)
+- Reference: [Godot Library](https://github.com/nezvers/Godot_library)
 
 - Licence: MIT
 
