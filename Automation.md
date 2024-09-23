@@ -1,9 +1,8 @@
-> This page is updated for version 1.0.5
+> This page is updated for version 1.0.6
 
 This page guides you to automate the use of SLib.
 
 ### Prerequisites:
-- Install SLib
 - Install and activate SLib Plugin
 
 ### Step 1: Install GDScriptMacros for the project
