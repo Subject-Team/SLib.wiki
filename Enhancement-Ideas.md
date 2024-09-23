@@ -75,21 +75,6 @@ Since SLib is a library that aims to provide various features, here's a ready-ma
 | Write Docs      | Not Started |
 | Merging         | Not Started |
 
-# Word Filter
-
-- Reference: [Bad Word Filter](https://github.com/rockgem/bad-words-filter)
-
-- Licence: MIT
-
-| Step            | Status      |
-|-----------------|-------------|
-| Licence Confirm | Done        |
-| Road Mapping    | Done        |
-| Developing      | Done        |
-| Bug Fix         | Started...  |
-| Write Docs      | Done        |
-| Merging         | Started...  |
-
 # Modifier
 
 - Reference: [Godot Modifier](https://github.com/samdze/godot-modifiers-plugin)
@@ -149,3 +134,18 @@ Since SLib is a library that aims to provide various features, here's a ready-ma
 | Bug Fix         | Not Started |
 | Write Docs      | Not Started |
 | Merging         | Not Started |
+
+# Word Filter (Done)
+
+- Reference: [Bad Word Filter](https://github.com/rockgem/bad-words-filter)
+
+- Licence: MIT
+
+| Step            | Status      |
+|-----------------|-------------|
+| Licence Confirm | Done        |
+| Road Mapping    | Done        |
+| Developing      | Done        |
+| Bug Fix         | Done        |
+| Write Docs      | Done        |
+| Merging         | Done        |
