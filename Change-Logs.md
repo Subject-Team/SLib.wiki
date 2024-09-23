@@ -1,12 +1,14 @@
 > This page is updated for version 1.0.5
 
 > [!TIP]
-> |Symbol|Concept  |
-> |------|---------|
-> |(F)   |Function |
-> |(P)   |Parameter|
-> |(M)   |Macro    |
-> |(Fi)  |File     |
+> |Symbol|Concept         |
+> |------|----------------|
+> |(F)   |Function        |
+> |(P)   |Parameter       |
+> |(M)   |Macro           |
+> |(Fi)  |File            |
+> |(V)   |Global Variable |
+> |(_V)  |Private Variable|
 
 1.0.6 (Not published)
 |New                                       |Edit                                                      |Update|Remove|Documentation|Bug Fix|Other|
@@ -19,6 +21,9 @@
 |(F)save_json_file                         |                                                          |      |      |             |       |     |
 |(F)load_json_file                         |                                                          |      |      |             |       |     |
 |(F)backup_json_file                       |                                                          |      |      |             |       |     |
+|(F)save_resource_file                     |                                                          |      |      |             |       |     |
+|(F)load_resource_file                     |                                                          |      |      |             |       |     |
+|(F)backup_resource_file                   |                                                          |      |      |             |       |     |
 
 [1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-B1)
 |New                       |Edit|Update|Remove|Documentation|Bug Fix|Other                     |
