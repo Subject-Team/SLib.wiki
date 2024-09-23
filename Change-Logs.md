@@ -1,16 +1,13 @@
-> This page is updated for version 1.0.5
+> This page is updated for version 1.0.6
 
 > [!TIP]
-> |Symbol|Concept         |
-> |------|----------------|
-> |(F)   |Function        |
-> |(P)   |Parameter       |
-> |(M)   |Macro           |
-> |(Fi)  |File            |
-> |(V)   |Global Variable |
-> |(_V)  |Private Variable|
+> |Symbol|Concept        |Symbol|Concept         |
+> |------|---------------|------|----------------|
+> |(F)   |Function       |(P)   |Parameter       |
+> |(M)   |Macro          |(Fi)  |File            |
+> |(V)   |Global Variable|(PV)  |Private Variable|
 
-# 1.0.6 (Not published)
+# [1.0.6](https://github.com/Subject-Team/SLib/releases/tag/1.0.6-S)
 |New                                       |Edit                                                      |Update|Remove|Documentation|Bug Fix|Other|
 |------------------------------------------|----------------------------------------------------------|------|------|-------------|-------|-----|
 |Automatic addition and removal of autoload|~~(Fi)"res://SLib.gd"~~ to (Fi)"res://addons/SLib/SLib.gd"|      |      |             |       |     |
