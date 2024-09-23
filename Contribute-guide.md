@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.5
+> This page is updated for version 1.0.6
 
 # Start Contribute
 This guide is intended for new contributors. It teaches you the basics of project participation. By contributing, you can improve the project and use better versions of it in your applications. If you are a user reading this page, you can contribute to the bug report by posting a topic.
