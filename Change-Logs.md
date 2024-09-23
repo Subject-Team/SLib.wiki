@@ -10,7 +10,7 @@
 > |(V)   |Global Variable |
 > |(_V)  |Private Variable|
 
-1.0.6 (Not published)
+# 1.0.6 (Not published)
 |New                                       |Edit                                                      |Update|Remove|Documentation|Bug Fix|Other|
 |------------------------------------------|----------------------------------------------------------|------|------|-------------|-------|-----|
 |Automatic addition and removal of autoload|~~(Fi)"res://SLib.gd"~~ to (Fi)"res://addons/SLib/SLib.gd"|      |      |             |       |     |
@@ -25,20 +25,20 @@
 |(F)load_resource_file                     |                                                          |      |      |             |       |     |
 |(F)backup_resource_file                   |                                                          |      |      |             |       |     |
 
-[1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-S)
+# [1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-S)
 |New                       |Edit|Update|Remove|Documentation|Bug Fix|Other                     |
 |--------------------------|----|------|------|-------------|-------|--------------------------|
 |(F)cast_ray_between_points|    |Plugin|      |             |       |Apply GDScript Style Guide|
 |(F)get_local_ip           |    |      |      |             |       |Add region manager        |
 |(M)fast-load              |    |      |      |             |       |                          |
 
-[1.0.4](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
+# [1.0.4](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
 |New          |Edit|Update|Remove|Documentation|Bug Fix|Other|
 |-------------|----|------|------|-------------|-------|-----|
 |(F)CustomSort|    |      |      |             |       |     |
 |(F)GetPath   |    |      |      |             |       |     |
 
-[1.0.3](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-S)
+# [1.0.3](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-S)
 |New                |Edit|Update        |Remove                         |Documentation|Bug Fix|Other      |
 |-------------------|----|--------------|-------------------------------|-------------|-------|-----------|
 |(F)FindChildOfClass|    |(F)SendError  |(P)FullUnique in (F)MergeUnique|             |       |Write types|
