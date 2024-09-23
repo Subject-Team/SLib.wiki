@@ -25,7 +25,7 @@
 |(F)load_resource_file                     |                                                          |      |      |             |       |     |
 |(F)backup_resource_file                   |                                                          |      |      |             |       |     |
 
-[1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-B1)
+[1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-S)
 |New                       |Edit|Update|Remove|Documentation|Bug Fix|Other                     |
 |--------------------------|----|------|------|-------------|-------|--------------------------|
 |(F)cast_ray_between_points|    |Plugin|      |             |       |Apply GDScript Style Guide|
