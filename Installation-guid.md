@@ -6,11 +6,6 @@
 To start using SLib, follow these steps:
 
 ### Step1: Install SLib Plugin
-- From AssetLib (Older version - NOT RECOMMENDED)
-1. **Find SLib in AssetLib**: Open your project, Go to `AssetLib` and search for `SLib` or `Subject Library`
-2. **Download and Install**: Click on library and use `Download` and `Install` options.
-3. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLibConfig` status to enable.
-- From GitHub (Latest version - RECOMMENDED)
 1. **Get SLib Plugin**: Download `SLibPlugin.zip` from [releases](https://github.com/Subject-Team/SLib/releases).
 2. **Import Plugin**: Open your project, go to `AssetLib`, click on `Import...` and import `SLibPlugin.zip` file.
 3. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLibConfig` status to enable.
