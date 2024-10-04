@@ -56,10 +56,10 @@
 |(F)MergeUnique|    |      |      |             |       |     |
 
 # [1.0.1:](https://github.com/Subject-Team/SLib/releases/tag/1.0.1-S)
-|New|Edit                                                                   |Update        |Remove|Documentation|Bug Fix    |Other                |
-|---|-----------------------------------------------------------------------|--------------|------|-------------|-----------|---------------------|
-|   |**Function name:** ~~(F)OSDefaultOpen~~ to (F)OSOpen                   |(F)SendError  |      |**New:** All |(F)FullPath|Write parameter types|
-|   |**Parameter name:** ~~(P)Variable~~ to (P)Value in (F)SetProjectSetting|(F)SendWarning|      |             |           |                     |
+|New|Edit                                               |Update        |Remove|Documentation|Bug Fix    |Other                |
+|---|---------------------------------------------------|--------------|------|-------------|-----------|---------------------|
+|   |~~(F)OSDefaultOpen~~ to (F)OSOpen                  |(F)SendError  |      |**New:** All |(F)FullPath|Write parameter types|
+|   |~~(P)Variable~~ to (P)Value in (F)SetProjectSetting|(F)SendWarning|      |             |           |                     |
 
 # [1.0.0:](https://github.com/Subject-Team/SLib/releases/tag/1.0.0-S)
 |New|Edit|Update|Remove|Documentation|Bug Fix|Other|
