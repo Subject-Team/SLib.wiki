@@ -5,6 +5,7 @@
 - Remove FullUnique parameter from MergeUnique
 - SLib config advice
 - Add CastRayBetweenPoints function
+- Add free_all_children function
 
 [gertkeno](https://forum.godotengine.org/u/gertkeno/summary) for:
 - Add FindChildOfClass function
