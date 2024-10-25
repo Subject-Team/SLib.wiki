@@ -138,6 +138,7 @@ In SLib you can sort arrays using a template array, this built-in feature is eas
 Patterns are like simple arrays, except that each object can be used only once, if there are multiple identical objects in the pattern, the pattern automatically holds the first object, and the rest of its equivalents are deleted. You can define patterns as variables or constants (constant is recommended). To sort by pattern; Just pass the Scrambled Array and pattern and the program will return the sorted array.
 
 |Macro (Recommended)|Normal Use|
+|-------------------|----------|
 |`sort %scramble_array% by %pattern%`|`SLib.patterned_sort(%scrambled_array% by %pattern%)`
 
 ### Unique Merger
