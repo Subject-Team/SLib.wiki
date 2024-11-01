@@ -8,9 +8,10 @@
 > |(V)   |Global Variable| |(PV)  |Private Variable|
 
 # [1.0.7](https://github.com/Subject-Team/SLib/wiki/Change-Logs) (Not published yet)
-|New                 |Edit|Update|Remove|Documentation|Bug Fix|Other|
-|--------------------|----|------|------|-------------|-------|-----|
-|(F)free_all_children|    |      |      |             |       |     |
+|New                 |Edit                  |Update|Remove|Documentation|Bug Fix|Other|
+|--------------------|----------------------|------|------|-------------|-------|-----|
+|(F)free_all_children|Region order          |      |      |             |       |     |
+|(F)stringify        |Main script class_name|      |      |             |       |     |
 
 # [1.0.6](https://github.com/Subject-Team/SLib/releases/tag/1.0.6-S)
 |New                                       |Edit                                                      |Update|Remove|Documentation|Bug Fix|Other|
