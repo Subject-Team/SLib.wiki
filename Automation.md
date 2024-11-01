@@ -1,6 +1,9 @@
-> This page is updated for version 1.0.6
+> This page is updated for version 1.0.7
 
 This page guides you to automate the use of SLib.
+
+> [!NOTE]
+> The SLib automation is a bit outdated, which is why it doesn't cover all the features.
 
 ### Prerequisites:
 - Install and activate SLib Plugin
