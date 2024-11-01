@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.6
+> This page is updated for version 1.0.7
 
 This is the place to keep links related to participation.
 
