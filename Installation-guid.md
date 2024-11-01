@@ -1,16 +1,16 @@
-> This page is updated for version 1.0.6
+> This page is updated for version 1.0.7
 
 > [!NOTE]
-> This guide is written for version `1.0.6` and may not be accurate for other versions; for installing other versions, check the [reversions](https://github.com/Subject-Team/SLib/wiki/Installation-guid/_history).
+> This guide is written for version `1.0.7` and may not be accurate for other versions; for installing other versions, check the [reversions](https://github.com/Subject-Team/SLib/wiki/Installation-guid/_history).
 
 To start using SLib, follow these steps:
 
 ### Step1: Install SLib Plugin
 #### From GitHub
-1. **Get SLib Plugin**: Download `SLibPlugin.zip` from [releases](https://github.com/Subject-Team/SLib/releases).
+1. **Get SLib Plugin**: Download `SLib Plugin.zip` from [releases](https://github.com/Subject-Team/SLib/releases).
 2. **Import Plugin**: Open your project, go to `AssetLib`, click on `Import...` and import `SLibPlugin.zip` file.
-3. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLibConfig` status to enable.
-4. **Remove Plugin Zip**: Now you can remove `SLibPlugin.zip`.
+3. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLib` status to enable.
+4. **Remove Plugin Zip**: Now you can remove `SLib Plugin.zip`.
 #### From Asset Library
 1. **Open Asset Library:** If you haven't opened your project, open it and go to AssetLib from the top of the page.
 2. **Download SLib:** Search for SLib in the search section and download it.
@@ -18,7 +18,7 @@ To start using SLib, follow these steps:
 
 <img src="https://github.com/user-attachments/assets/8c093e4b-1ec1-4b97-9a26-cd943eb2aa20" alt="Installation" width="500">
 
-4. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLibConfig` status to enable.
+4. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLib` status to enable.
 
 ### Step2: Activate Automation
 See [here](https://github.com/Subject-Team/SLib/wiki/Automation) for set up automation system.
