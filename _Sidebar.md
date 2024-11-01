@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/Subject-Team/SLib/Main/SLib.png)
+![](https://raw.githubusercontent.com/Subject-Team/SLib/Main/Preview.png)
