@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.6
+> This page is updated for version 1.0.7
 
 - **Ease of Installation**: SLib is very easy to install.
 - **Code Readability**: SLib helps make unreadable code readable quickly. It replaces complex and incomprehensible parts with useful and comprehensible expressions.
