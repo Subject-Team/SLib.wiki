@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.6
+> This page is updated for version 1.0.7
 
 [snipercup](https://github.com/snipercup) for:
 - Add MergeUnique function
