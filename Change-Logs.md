@@ -6,6 +6,16 @@
 > |(F)   |Function       | |(P)   |Parameter       |
 > |(M)   |Macro          | |(Fi)  |File            |
 > |(V)   |Global Variable| |(PV)  |Private Variable|
+> |(W)   |Warning        | |(E)   |Error           |
+
+# 1.1.0(NOT PUBLISHED YET)
+|New                                               |Edit|Update|Remove|Documentation|Bug Fix                                       |Other|
+|--------------------------------------------------|----|------|------|-------------|----------------------------------------------|-----|
+|(Fi)"res://Demo.gd"                               |~~(P)type_name~~ to (P)target_class in (F)find_child_of_class|      |      |Add icon     |(W)int_as_enum_without_cast in (F)get_local_ip|file_update [PR#32](https://github.com/Subject-Team/SLib/pull/32)|
+|(Fi)"ree://Demo.tscn"                             |Error & Warning Type|      |      |Align center |                                              |     |
+|Automatic modify for local path in (F)os_open     |    ||      |Update All   |                                              |     |
+|(Fi)"res://addons/SLib/SLib.png"                  |    |      |      |             |                                              |     |
+|Add type for (P)object in (F)appear & (F)disappear|    |      |      |             |                                              |     |
 
 # [1.0.7](https://github.com/Subject-Team/SLib/releases/tag/1.0.7-S)
 |New                 |Edit                  |Update|Remove|Documentation|Bug Fix|Other|
