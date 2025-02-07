@@ -1,80 +1,179 @@
 > This page is updated for version 1.0.7
 
 > [!TIP]
-> |Symbol|Concept        | |Symbol|Concept         |
-> |------|---------------|-|------|----------------|
-> |(F)   |Function       | |(P)   |Parameter       |
-> |(M)   |Macro          | |(Fi)  |File            |
-> |(V)   |Global Variable| |(PV)  |Private Variable|
-> |(W)   |Warning        | |(E)   |Error           |
+> |Symbol|Concept         |-|Symbol|Concept         |
+> |------|----------------|-|------|----------------|
+> |(F)   |Function        |-|(P)   |Parameter       |
+> |(M)   |Macro           |-|(Fi)  |File            |
+> |(V)   |Global Variable |-|(PV)  |Private Variable|
+> |(W)   |Warning         |-|(E)   |Error           |
+> |(PF)  |Private Function|-|      |                |
 
 # 1.1.0(NOT PUBLISHED YET)
-|New                                               |Edit|Update|Remove|Documentation|Bug Fix                                       |Other|
-|--------------------------------------------------|----|------|------|-------------|----------------------------------------------|-----|
-|(Fi)"res://Demo.gd"                               |~~(P)type_name~~ to (P)target_class in (F)find_child_of_class|      |      |Add icon     |(W)int_as_enum_without_cast in (F)get_local_ip|file_update [PR#32](https://github.com/Subject-Team/SLib/pull/32)|
-|(Fi)"ree://Demo.tscn"                             |Error & Warning Type|      |      |Align center |                                              |     |
-|Automatic modify for local path in (F)os_open     |    ||      |Update All   |                                              |     |
-|(Fi)"res://addons/SLib/SLib.png"                  |    |      |      |             |                                              |     |
-|Add type for (P)object in (F)appear & (F)disappear|    |      |      |             |                                              |     |
+## New
+- (Fi)res://Demo.gd
+- (Fi)ree://Demo.tscn
+- (Fi)res://addons/SLib/SLib.png
+- (F)set_file_path
+- (F)localize_path
+- Add (Fi)res://addons/SLib/SLibConfig.gd class_name: SLibPlugin
+- Error handling for (F)save_log
+## Edit
+- ~~(P)type_name~~ to (P)target_class in (F)find_child_of_class
+- Error and warning formating
+- ~~(F)file_path~~ to (F)get_file_path
+- ~~(F)full_path~~ to (F)globalize_path
+- ~~(V)defaults~~ to (PV)_defaluts
+- ~~(V)file_locations~~ to (PV)_file_locations
+- ~~(F)stringify~~ to (F)stringify_array
+## Update
+- Automatic modify for local path in (F)os_open
+- Use lambda function for (F)patterned_sort
+- Error handling in (F)save_file
+- Default value for (P)type in (F)load_file (For JSON, Config and Resource files)
+- Use `TYPE_BOOL` instead `1` in (F)change_pause
+## Remove
+- (F)save_config_file
+- (F)load_config_file
+- (F)backup_config_file
+- (F)save_json_file
+- (F)load_json_file
+- (F)backup_json_file
+- (F)save_resource_file
+- (F)load_resource_file
+- (F)backup_resource_file
+- (PV)_user_pattern
+- (PF)_sorter
+## Documentation
+### New
+- Library icon
+### Edit 
+- Lists
+- Note formating
+- Align text and icon
+### Update
+- All
+## Bug Fix
+- (W)int_as_enum_without_cast in (F)get_local_ip
+- set key for config files in (F)save_file, (F)load_file and (F)backup_file
+- Fix [#51](https://github.com/Subject-Team/SLib/issues/51) (Note: Reverted for use another system)
+- Fix [#31](https://github.com/Subject-Team/SLib/issues/31)
+- Fix defalut value in (F)backup_file in load file
+- Fix remained changes in [af154fb](https://github.com/Subject-Team/SLib/commit/af154fb2bd57b3882e551d965fae95520b50d46d)
+- Fix (F)globalize_path call in (F)os_open
+## Other
+- ~~file_update [#32](https://github.com/Subject-Team/SLib/pull/32)~~ (Note: Replaced by another system)
+- Advanced file managament system
+- More type hints
 
 # [1.0.7](https://github.com/Subject-Team/SLib/releases/tag/1.0.7-S)
-|New                 |Edit                  |Update|Remove|Documentation|Bug Fix|Other|
-|--------------------|----------------------|------|------|-------------|-------|-----|
-|(F)free_all_children|Region order          |      |      |             |       |     |
-|(F)stringify        |Main script class_name|      |      |             |       |     |
+## New
+- (F)free_all_children
+- (F)stringify
+## Edit
+- Region order
+- Main script class name
+## Update
+## Remove
+## Documentation
+## Bug Fix
+## Other
 
 # [1.0.6](https://github.com/Subject-Team/SLib/releases/tag/1.0.6-S)
-|New                                       |Edit                                                      |Update|Remove|Documentation|Bug Fix|Other|
-|------------------------------------------|----------------------------------------------------------|------|------|-------------|-------|-----|
-|Automatic addition and removal of autoload|~~(Fi)"res://SLib.gd"~~ to (Fi)"res://addons/SLib/SLib.gd"|      |      |             |       |     |
-|(F)is_word_ok                             |                                                          |      |      |             |       |     |
-|(F)save_config_file                       |                                                          |      |      |             |       |     |
-|(F)load_config_file                       |                                                          |      |      |             |       |     |
-|(F)backup_config_file                     |                                                          |      |      |             |       |     |
-|(F)save_json_file                         |                                                          |      |      |             |       |     |
-|(F)load_json_file                         |                                                          |      |      |             |       |     |
-|(F)backup_json_file                       |                                                          |      |      |             |       |     |
-|(F)save_resource_file                     |                                                          |      |      |             |       |     |
-|(F)load_resource_file                     |                                                          |      |      |             |       |     |
-|(F)backup_resource_file                   |                                                          |      |      |             |       |     |
+## New
+- Automatic addition and removal of autoload
+- (F)is_word_ok
+- (F)save_config_file
+- (F)load_config_file
+- (F)backup_config_file
+- (F)save_json_file
+- (F)load_json_file
+- (F)backup_json_file
+- (F)save_resource_file
+- (F)load_resource_file
+- (F)backup_resource_file
+## Edit
+- ~~(Fi)"res://SLib.gd"~~ to (Fi)"res://addons/SLib/SLib.gd"
+## Update
+## Remove
+## Documentation
+## Bug Fix
+## Other
 
 # [1.0.5](https://github.com/Subject-Team/SLib/releases/tag/1.0.5-S)
-|New                       |Edit|Update|Remove|Documentation|Bug Fix|Other                     |
-|--------------------------|----|------|------|-------------|-------|--------------------------|
-|(F)cast_ray_between_points|    |Plugin|      |             |       |Apply GDScript Style Guide|
-|(F)get_local_ip           |    |      |      |             |       |Add region manager        |
-|(M)fast-load              |    |      |      |             |       |                          |
+## New
+- (F)cast_ray_between_points
+- (F)get_local_ip
+- (M)fast-load
+## Edit
+## Update
+- Some update in plugin
+## Remove
+## Documentation
+## Bug Fix
+## Other
+- Apply GDScript Style Guide
+- Add region manager
 
 # [1.0.4](https://github.com/Subject-Team/SLib/releases/tag/1.0.4-S)
-|New          |Edit|Update|Remove|Documentation|Bug Fix|Other|
-|-------------|----|------|------|-------------|-------|-----|
-|(F)CustomSort|    |      |      |             |       |     |
-|(F)GetPath   |    |      |      |             |       |     |
+## New
+- (F)CustomSort
+- (F)GetPath
+## Edit
+## Update
+## Remove
+## Documentation
+## Bug Fix
+## Other
 
 # [1.0.3](https://github.com/Subject-Team/SLib/releases/tag/1.0.3-S)
-|New                |Edit|Update        |Remove                         |Documentation|Bug Fix|Other      |
-|-------------------|----|--------------|-------------------------------|-------------|-------|-----------|
-|(F)FindChildOfClass|    |(F)SendError  |(P)FullUnique in (F)MergeUnique|             |       |Write types|
-|(F)expDecay        |    |(F)SendWarning|                               |             |       |           |
-|(F)Appear          |    |              |                               |             |       |           |
-|(F)Disappear       |    |              |                               |             |       |           |
-|(F)PauseChange     |    |              |                               |             |       |           |
-|SLibConfig plugin  |    |              |                               |             |       |           |
+## New
+- (F)FindChildOfClass
+- (F)expDecay
+- (F)Appear
+- (F)Disappear
+- (F)PauseChange
+- SLibConfig plugin
+## Edit
+## Update
+- (F)SendError
+- (F)SendWarning
+## Remove
+- (P)FullUnique from (F)MergeUnique
+## Documentation
+## Bug Fix
+## Other
+- More type hints
 
 # [1.0.2:](https://github.com/Subject-Team/SLib/releases/tag/1.0.2-S)
-|New           |Edit|Update|Remove|Documentation|Bug Fix|Other|
-|--------------|----|------|------|-------------|-------|-----|
-|(F)MergeUnique|    |      |      |             |       |     |
+## New
+- (F)MergeUnique
+## Edit
+## Update
+## Remove
+## Documentation
+## Bug Fix
+## Other
 
 # [1.0.1:](https://github.com/Subject-Team/SLib/releases/tag/1.0.1-S)
-|New|Edit                                               |Update        |Remove|Documentation|Bug Fix    |Other                |
-|---|---------------------------------------------------|--------------|------|-------------|-----------|---------------------|
-|   |~~(F)OSDefaultOpen~~ to (F)OSOpen                  |(F)SendError  |      |**New:** All |(F)FullPath|Write parameter types|
-|   |~~(P)Variable~~ to (P)Value in (F)SetProjectSetting|(F)SendWarning|      |             |           |                     |
+## New
+## Edit
+- ~~(F)OSDefaultOpen~~ to (F)OSOpen
+- ~~(P)Variable~~ to (P)Value in (F)SetProjectSetting
+## Update
+- (F)SendError
+- (F)SendWarning
+## Remove
+## Documentation
+### New:
+- All
+## Bug Fix
+- (F)FullPath
+## Other
+- Add type hints
 
 # [1.0.0:](https://github.com/Subject-Team/SLib/releases/tag/1.0.0-S)
-|New|Edit|Update|Remove|Documentation|Bug Fix|Other|
-|---|----|------|------|-------------|-------|-----|
+## Frist Version
 
 
 
