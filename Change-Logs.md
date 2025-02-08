@@ -18,6 +18,7 @@
 - (F)localize_path
 - Add (Fi)res://addons/SLib/SLibConfig.gd class_name: SLibPlugin
 - Error handling for (F)save_log
+- Check directory and file before load data in (F)load_file, send error if dir and/or file is not exists and return default value
 ## Edit
 - ~~(P)type_name~~ to (P)target_class in (F)find_child_of_class
 - Error and warning formating
@@ -26,12 +27,15 @@
 - ~~(V)defaults~~ to (PV)_defaluts
 - ~~(V)file_locations~~ to (PV)_file_locations
 - ~~(F)stringify~~ to (F)stringify_array
+- Change seperator in (P)config from "," to "/" in (F)save_file and (F)load_file
 ## Update
 - Automatic modify for local path in (F)os_open
 - Use lambda function for (F)patterned_sort
 - Error handling in (F)save_file
 - Default value for (P)type in (F)load_file (For JSON, Config and Resource files)
 - Use `TYPE_BOOL` instead `1` in (F)change_pause
+- Use internal function for globalizing paths
+- Remove TYPE_NIL from save_file and move it to Other types section (It has no special effect, it is simply done to improve the code structure)
 ## Remove
 - (F)save_config_file
 - (F)load_config_file
