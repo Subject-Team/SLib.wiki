@@ -19,6 +19,7 @@
 - Add (Fi)res://addons/SLib/SLibConfig.gd class_name: SLibPlugin
 - Error handling for (F)save_log
 - Check directory and file before load data in (F)load_file, send error if dir and/or file is not exists and return default value
+- Default Value for (P)type in (F)backup_file
 ## Edit
 - ~~(P)type_name~~ to (P)target_class in (F)find_child_of_class
 - Error and warning formating
