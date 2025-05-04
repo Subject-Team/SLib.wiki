@@ -4,7 +4,7 @@
 > |Symbol|Concept         |-|Symbol|Concept         |
 > |------|----------------|-|------|----------------|
 > |(F)   |Function        |-|(P)   |Parameter       |
-> |(M)   |Macro           |-|(Fi)  |File            |
+> |(M)   |Macro(Removed)          |-|(Fi)  |File            |
 > |(V)   |Global Variable |-|(PV)  |Private Variable|
 > |(W)   |Warning         |-|(E)   |Error           |
 > |(PF)  |Private Function|-|      |                |
@@ -49,6 +49,7 @@
 - (F)backup_resource_file
 - (PV)_user_pattern
 - (PF)_sorter
+- (M)All
 ## Documentation
 ### New
 - Library icon
@@ -61,14 +62,14 @@
 ## Bug Fix
 - (W)int_as_enum_without_cast in (F)get_local_ip
 - set key for config files in (F)save_file, (F)load_file and (F)backup_file
-- Fix [#51](https://github.com/Subject-Team/SLib/issues/51) (Note: Reverted for use another system)
+- Fix [#51](https://github.com/Subject-Team/SLib/issues/51) (Note: Reverted for use SLib AFMS)
 - Fix [#31](https://github.com/Subject-Team/SLib/issues/31)
 - Fix defalut value in (F)backup_file in load file
 - Fix remained changes in [af154fb](https://github.com/Subject-Team/SLib/commit/af154fb2bd57b3882e551d965fae95520b50d46d)
 - Fix (F)globalize_path call in (F)os_open
 ## Other
-- ~~file_update [#32](https://github.com/Subject-Team/SLib/pull/32)~~ (Note: Replaced by another system)
-- Advanced file managament system
+- ~~file_update [#32](https://github.com/Subject-Team/SLib/pull/32)~~ (Note: Replaced by "SLib AFMS")
+- SLib Advanced file managament system (SLib AFMS)
 - More type hints
 
 # [1.0.7](https://github.com/Subject-Team/SLib/releases/tag/1.0.7-S)
