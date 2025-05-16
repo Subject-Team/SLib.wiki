@@ -35,7 +35,6 @@ SLib is currently only available for GDScript, but to improve the code quality o
 ## Submit Issues
 
 Issues are one of the best ways to get involved:
-* automation
 * bug
 * contribute
 * documentation
