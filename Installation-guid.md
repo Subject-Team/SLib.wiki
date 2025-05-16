@@ -20,9 +20,6 @@ To start using SLib, follow these steps:
 
 4. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLib` status to enable.
 
-### Step2: Activate Automation
-See [here](https://github.com/Subject-Team/SLib/wiki/Automation) for set up automation system.
-
 ### Step3: Finishing Installation
 1. **Reload Project**: To apply changes use `Project > Reload Current Project`.
 2. **Check Plugin**: Go to `Project > Project Settings > General`, Turn on `Advanced Settings` and search `SLib/`, if you have settings in `SLib/` plugin installed. (If you haven't `SLib/` run your project with `F6` and try again)
@@ -31,7 +28,6 @@ See [here](https://github.com/Subject-Team/SLib/wiki/Automation) for set up auto
 func _ready():
     SLib.merge_unique([2],[3])
 ```
-4. **Check Automation**: Write `save "Test" in "res://Test.save"` and press enter or right-arrow, if code changed to `SLib.save_file("res://Test.save", "Test")` automation setup is correct.
 
 ### Finish
 Congratulations, now you can use all the features of SLib!
