@@ -30,8 +30,6 @@ You can use SLib in only 2 steps:
 
 [How To Install](https://github.com/Subject-Team/SLib/wiki/Installation-guid)
 
-[Automation](https://github.com/Subject-Team/SLib/wiki/Automation)
-
 ### Step 3: Learning
 
 [How To Use](https://github.com/Subject-Team/SLib/wiki/Learn-how-to-use-SLib)
