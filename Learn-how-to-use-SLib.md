@@ -5,9 +5,6 @@
 > [!IMPORTANT]
 > Parameters in `%parameter_name%`, for use don't write `%`!
 
-> [!NOTE]
-> See [here](https://github.com/Subject-Team/SLib/wiki/Detailed-capabilities) for functions details.
-
 ## Step 1: Customization Default Parameters
 
 In SLib functions, some parameters can be set by default, this feature means that you don't need to specify the desired parameter when using the function. When you do not specify a parameter with a default value, that parameter will use the value set in the SLib config, which can be accessed through the project settings.
@@ -30,39 +27,21 @@ SLib provides a few additional features for saving and loading your project file
 ### File Path Converter In SLib
 
 In Godot, files are addressed locally (`res://`&`user://`), sometimes we need to get their full path, SLib has a function to convert local addresses to global:
-
-|Code|Macro|
-|----|-----|
-|`SLib.full_path(%local_path%)`|`full path %local_path%`|
+```
+SLib.full_path(%local_path%)
+```
 
 ### SLib File Manager With FileAccess
 
-SLib has 3 modes for file management by FileAccess: Advanced Mode, Fast Mode & Simple Mode.
-
-> [!TIP]
-> 1. You don't need to use all the functions of this section, the priority is **Advanced Load**, **Advanced Save** and **Fast Backup**, and if you can use them, _skip the rest of the sections._
-> 2. SLib allows you to save & load files from files in the shortest time, to use this feature you need two prerequisites: **Standard variable naming** & **Define file path with a key of the same name as the variable**. If you have done these two things, you can use **SLib Advanced Save & Load**.
-
-> [!NOTE]
-> All the cases are eventually automatically converted to simple mode and are just to make it easier and faster to write code.
-
 > [!IMPORTANT]
-> 1. **Fast Load** and **Simple Load** returns only the contents of the file, to store the contents of the file in a variable type the line, press the `right arrow` key on the keyboard, before `SLib.load_file...` add the variable name and the `=` sign.
-> 2. If you are using "SLib **G**lobal **F**ile **L**ocations", you should use "GFL Mode" column.
-> 3. If you aren't using [SLib **G**lobal **F**ile **L**ocations (GFL)](https://github.com/Subject-Team/SLib/wiki/Learn-how-to-use-SLib/_edit#global-file-location-manger), you can't use Advanced Mode!
+> 1. **Load** function returns only the contents of the file, to store the contents of the file in a variable type the line, go before `SLib.load_file...` add the variable name and the `=` sign.
+> 2. If you are using [SLib **G**lobal **F**ile **L**ocations](https://github.com/Subject-Team/SLib/wiki/Learn-how-to-use-SLib/_edit#global-file-location-manger) for your file path, you should use "GFL Mode" column.
 
-|Managers|Descriptions|Use (Without GFL)|GFL Mode|
+|Managers |Descriptions |Use (Without GFL)|GFL Mode|
 |--------|------------|-----------------|--------|
-|**Advanced** Load|This will automatically load your variable from the corresponding file.|Only in GFL|`advance_load %variable_name%`
-|**Advanced** Save|You can also use **SLib Advanced Save** if you set your filepath key to have the same name as its corresponding variable.|Only in GFL|`save %variable_name%`
-||
-|**Fast** Load|If you can't use Advanced Load, you can still use Fast Load, this feature eliminates the need to write the entire load code and is a bit faster from other ways.|Only in GFL|`load %file_path%`
-|**Fast** Save|Fast Save will store your variable in the desired file|`save %variable% in %file_path%`|`save %variable% in %path_key% GFL`
-|**Fast** Backup|Fast Backup creates a backup of the target file and saves it next to the original file with the default suffix specified in the project settings.|`backup %file_path%`|`backup %path_key% GFL`
-||
-|**Simple** Load|The simplest way to work with files is to call functions directly, which requires writing the entire code.|`SLib.load_file(%full_path%)`|`SLib.load_file(SLib.file_path(%path_key%))`
-|**Simple** Save|Saves the variable to the target file, creating it if the file does not exist.|`SLib.save_file(%full_path%, %variable%)`|`SLib.save_file(SLib.file_path(%path_key%), %variable%)`
-|**Simple** Backup|Creates a backup file like Fast Backup.|`SLib.backup_file(%full_path%)`|`SLib.backup_file(SLib.file_path(%path_key%))`
+|Load |Returns the content saved in the file.|`SLib.load_file(%full_path%)`|`SLib.load_file(SLib.get_file_path(%path_key%))`
+|Save |Saves the variable to the target file, creating it if the file does not exist.|`SLib.save_file(%full_path%, %variable%)`|`SLib.save_file(SLib.get_file_path(%path_key%), %variable%)`
+|Backup |Creates a backup file in same destination.|`SLib.backup_file(%full_path%)`|`SLib.backup_file(SLib.file_path(%path_key%))`
 
 ### SLib File Manager For Config Files
 
