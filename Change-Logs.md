@@ -1,5 +1,3 @@
-> This page is updated for version 1.0.7
-
 > [!TIP]
 > |Symbol|Concept         |-|Symbol|Concept         |
 > |------|----------------|-|------|----------------|
