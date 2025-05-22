@@ -1,4 +1,4 @@
-> This page is updated for version 1.0.7
+All documentation about SLib is here:
 
 **Godot Documentation**: Install project, press F1 and search `SLib` to see docs.
 
