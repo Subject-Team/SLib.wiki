@@ -1,5 +1,3 @@
-> This page is updated for version 1.0.7
-
 # Start Contribute
 This guide is intended for new contributors. It teaches you the basics of project participation. By contributing, you can improve the project and use better versions of it in your applications. If you are a user reading this page, you can contribute to the bug report by posting a topic.
 See [here](https://github.com/Subject-Team/SLib/wiki/Types-of-contributions) for Types of contributions.
@@ -65,6 +63,10 @@ If you have enough experience and knowledge in SLib, you can help the project by
 ## Translations
 
 If you have translation skills, you can translate the documentation to help globalize SLib.
+
+## Animations
+
+You can add new animations or improve current animations for SLib Animation System.
 
 ## Parallel development
 ### Basic setup
