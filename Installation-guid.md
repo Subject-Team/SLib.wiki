@@ -1,23 +1,19 @@
-> This page is updated for version 1.0.7
-
 > [!NOTE]
-> This guide is written for version `1.0.7` and may not be accurate for other versions; for installing other versions, check the [reversions](https://github.com/Subject-Team/SLib/wiki/Installation-guid/_history).
+> This guide is written for version `1.1.0` and may not be accurate for other versions; for installing other versions, check the [reversions](https://github.com/Subject-Team/SLib/wiki/Installation-guid/_history).
 
 To start using SLib, follow these steps:
 
 ### Step1: Install SLib Plugin
+We strongly recommend installing from GitHub so you can have the most up-to-date version, but you can also do so from the Godot Asset Library:
 #### From GitHub
-1. **Get SLib Plugin**: Download `SLib Plugin.zip` from [releases](https://github.com/Subject-Team/SLib/releases).
-2. **Import Plugin**: Open your project, go to `AssetLib`, click on `Import...` and import `SLibPlugin.zip` file.
+1. **Get SLib Plugin**: Download `SLib.Plugin.1.1.0-S.zip` from [releases](https://github.com/Subject-Team/SLib/releases). [download latest now! (direct link)](https://github.com/Subject-Team/SLib/releases/download/1.1.0-S/SLib.Plugin.1.1.0-S.zip)
+2. **Import Plugin**: Open your project, go to `AssetLib` tab, click on `Import...` and import zip file.
 3. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLib` status to enable.
-4. **Remove Plugin Zip**: Now you can remove `SLib Plugin.zip`.
+4. **Remove Plugin Zip**: Now you can remove zip file.
 #### From Asset Library
 1. **Open Asset Library:** If you haven't opened your project, open it and go to AssetLib from the top of the page.
-2. **Download SLib:** Search for SLib in the search section and download it.
-3. **Install SLib:** Select the Install... option, in the window that opens, click the right arrow to select the files to install, then select as shown below and click Install.
-
-<img src="https://github.com/user-attachments/assets/8c093e4b-1ec1-4b97-9a26-cd943eb2aa20" alt="Installation" width="500">
-
+2. **Download SLib:** Search for `SLib` in the search section and download it.
+3. **Install SLib:** Select the `Install...` option, in the window that opens, click the right arrow to select the files to install, then select `addons/SLib` folder and files in this folder, deselect other and click Install.
 4. **Activate Plugin**: Go to `Project > Project Settings > Plugins` and set `SLib` status to enable.
 
 ### Step3: Finishing Installation
