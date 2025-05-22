@@ -7,7 +7,7 @@
 > |(W)   |Warning         |-|(E)   |Error           |
 > |(PF)  |Private Function|-|(A)   |Animation       |
 
-# 1.1.0(NOT PUBLISHED YET)
+# [1.1.0](https://github.com/Subject-Team/SLib/releases/tag/1.1.0-S)
 ## New
 - Boot splash picture
 - (Fi)res://Demo.gd
