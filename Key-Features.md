@@ -1,5 +1,3 @@
-> This page is updated for version 1.0.7
-
 - **Ease of Installation**: SLib is very easy to install.
 - **Code Readability**: SLib helps make unreadable code readable quickly. It replaces complex and incomprehensible parts with useful and comprehensible expressions.
 - **Efficiency**: You can execute multiple lines of code with a single line using SLib, which reduces the need to write duplicate sections.
@@ -10,5 +8,16 @@
   - `set_project_setting()` and `get_project_setting()`: For managing project settings.
   - `save_file()` and `load_file()`: For file operations.
   - `send_error()`, `send_warning()`, and `send_alert()`: For error and alert handling.
+- **SLib packages**: SLib provides some **system** and **package** that have multi abilities in a unit:
+  - Global File Locations System
+  - Advanced File Management System
+  - Animations System
+  - Data Tools Package
+  - Scene Management System
+  - Node Management System
+  - Project Management System
+  - OS Communication System
+  - Advanced Debugging Package
+  - State Management System
 
 These features make SLib a powerful and efficient tool for Godot developers, simplifying many common tasks and improving code quality.
