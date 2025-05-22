@@ -23,6 +23,8 @@
 - `SLibPlugin` class for plugin script
 - SLib Advanced file managament system (SLib AFMS)
 - SLib Animation system
+- (A)fade_in
+- (A)fade_out
 - (A)scale
 - (A)rotate
 - (A)move
