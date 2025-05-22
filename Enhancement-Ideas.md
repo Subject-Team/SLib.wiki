@@ -1,7 +1,5 @@
 Since SLib is a library that aims to provide various features, here's a ready-made list of items you can use to enhance it. To work on one of these enhancements, create a clone, develop the desired feature, and finally submit a pull request.
 
-You can also see [this list](https://github.com/stars/mkh-user/lists/slib).
-
 # Improvement of the tile map in Godot
 
 - Reference: [Better Terrain](https://github.com/Portponky/better-terrain)
