@@ -173,7 +173,7 @@
 ## Other
 - More type hints
 
-# [1.0.2:](https://github.com/Subject-Team/SLib/releases/tag/1.0.2-S)
+# [1.0.2](https://github.com/Subject-Team/SLib/releases/tag/1.0.2-S)
 ## New
 - (F)MergeUnique
 ## Edit
@@ -183,7 +183,7 @@
 ## Bug Fix
 ## Other
 
-# [1.0.1:](https://github.com/Subject-Team/SLib/releases/tag/1.0.1-S)
+# [1.0.1](https://github.com/Subject-Team/SLib/releases/tag/1.0.1-S)
 ## New
 ## Edit
 - ~~(F)OSDefaultOpen~~ to (F)OSOpen
@@ -200,7 +200,7 @@
 ## Other
 - Add type hints
 
-# [1.0.0:](https://github.com/Subject-Team/SLib/releases/tag/1.0.0-S)
+# [1.0.0](https://github.com/Subject-Team/SLib/releases/tag/1.0.0-S)
 ## Frist Version
 
 
