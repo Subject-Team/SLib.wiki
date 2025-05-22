@@ -4,13 +4,14 @@
 > |Symbol|Concept         |-|Symbol|Concept         |
 > |------|----------------|-|------|----------------|
 > |(F)   |Function        |-|(P)   |Parameter       |
-> |(M)   |Macro(Removed)          |-|(Fi)  |File            |
+> |(M)   |Macro(Removed)  |-|(Fi)  |File            |
 > |(V)   |Global Variable |-|(PV)  |Private Variable|
 > |(W)   |Warning         |-|(E)   |Error           |
-> |(PF)  |Private Function|-|      |                |
+> |(PF)  |Private Function|-|(A)   |Animation       |
 
 # 1.1.0(NOT PUBLISHED YET)
 ## New
+- Boot splash picture
 - (Fi)res://Demo.gd
 - (Fi)ree://Demo.tscn
 - (Fi)res://addons/SLib/SLib.png
@@ -19,7 +20,16 @@
 - Add (Fi)res://addons/SLib/SLibConfig.gd class_name: SLibPlugin
 - Error handling for (F)save_log
 - Check directory and file before load data in (F)load_file, send error if dir and/or file is not exists and return default value
+- Auto-check data type in (F)load_file
 - Default Value for (P)type in (F)backup_file
+- `SLibPlugin` class for plugin script
+- SLib Advanced file managament system (SLib AFMS)
+- SLib Animation system
+- (A)scale
+- (A)rotate
+- (A)move
+- (A)change_opacity
+- (V)Errors
 ## Edit
 - ~~(P)type_name~~ to (P)target_class in (F)find_child_of_class
 - Error and warning formating
@@ -28,15 +38,22 @@
 - ~~(V)defaults~~ to (PV)_defaluts
 - ~~(V)file_locations~~ to (PV)_file_locations
 - ~~(F)stringify~~ to (F)stringify_array
-- Change seperator in (P)config from "," to "/" in (F)save_file and (F)load_file
+- Change seperator in (P)config from `,` to `/` in (F)save_file and (F)load_file (also (F)backup_file)
 ## Update
+- Update project repo to Godot 4.3
 - Automatic modify for local path in (F)os_open
+- GFL system logic
+- Tween (Animations) type controls
 - Use lambda function for (F)patterned_sort
+- (F)change_pause error handling
 - Error handling in (F)save_file
 - Default value for (P)type in (F)load_file (For JSON, Config and Resource files)
 - Use `TYPE_BOOL` instead `1` in (F)change_pause
 - Use internal function for globalizing paths
 - Remove TYPE_NIL from save_file and move it to Other types section (It has no special effect, it is simply done to improve the code structure)
+- Security docs
+- Recursive mode for (F)save_file automated directory creating
+- Library debugging system
 ## Remove
 - (F)save_config_file
 - (F)load_config_file
@@ -50,26 +67,31 @@
 - (PV)_user_pattern
 - (PF)_sorter
 - (M)All
+- Done [#56](https://github.com/Subject-Team/SLib/issues/56)
 ## Documentation
 ### New
 - Library icon
 ### Edit 
 - Lists
-- Note formating
+- Note, Tip & ... formating
 - Align text and icon
 ### Update
 - All
+### Bug Fix
+- Fix links
 ## Bug Fix
 - (W)int_as_enum_without_cast in (F)get_local_ip
 - set key for config files in (F)save_file, (F)load_file and (F)backup_file
 - Fix [#51](https://github.com/Subject-Team/SLib/issues/51) (Note: Reverted for use SLib AFMS)
 - Fix [#31](https://github.com/Subject-Team/SLib/issues/31)
-- Fix defalut value in (F)backup_file in load file
+- Fix [#52](https://github.com/Subject-Team/SLib/issues/52)
 - Fix remained changes in [af154fb](https://github.com/Subject-Team/SLib/commit/af154fb2bd57b3882e551d965fae95520b50d46d)
 - Fix (F)globalize_path call in (F)os_open
+- Fix logic bugs in (F)load_file
+- Fix (A)fade_in bug
+- Fix relative animations logic
 ## Other
 - ~~file_update [#32](https://github.com/Subject-Team/SLib/pull/32)~~ (Note: Replaced by "SLib AFMS")
-- SLib Advanced file managament system (SLib AFMS)
 - More type hints
 
 # [1.0.7](https://github.com/Subject-Team/SLib/releases/tag/1.0.7-S)
