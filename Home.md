@@ -20,12 +20,6 @@ You can use SLib in only 2 steps:
 
 [Key Features](https://github.com/Subject-Team/SLib/wiki/Key-Features)
 
-[Versions](https://github.com/Subject-Team/SLib/wiki/Versions)
-
-[Change Logs](https://github.com/Subject-Team/SLib/wiki/Change-Logs)
-
-[Supported Versions](https://github.com/Subject-Team/SLib/wiki/Supported-Versions)
-
 ### Step 2: Installation
 
 [How To Install](https://github.com/Subject-Team/SLib/wiki/Installation-guid)
@@ -34,15 +28,21 @@ You can use SLib in only 2 steps:
 
 [How To Use](https://github.com/Subject-Team/SLib/wiki/Learn-how-to-use-SLib)
 
-[Detailed capabilities](https://github.com/Subject-Team/SLib/wiki/Detailed-capabilities)
-
-[Bug fix guid](https://github.com/Subject-Team/SLib/wiki/Bug-fix-guide)
-
 [Community and Support](https://github.com/Subject-Team/SLib/wiki/Community-and-Support)
 
 [Documentation](https://github.com/Subject-Team/SLib/wiki/Documentation)
 
-### Step 4: Contribute
+## Other Pages
+
+[Versions](https://github.com/Subject-Team/SLib/wiki/Versions)
+
+[Change Logs](https://github.com/Subject-Team/SLib/wiki/Change-Logs)
+
+[Supported Versions](https://github.com/Subject-Team/SLib/wiki/Supported-Versions)
+
+[Detailed capabilities](https://github.com/Subject-Team/SLib/wiki/Detailed-capabilities)
+
+[Bug fix guid](https://github.com/Subject-Team/SLib/wiki/Bug-fix-guide)
 
 [Types of contributions](https://github.com/Subject-Team/SLib/wiki/Types-of-contributions)
 
