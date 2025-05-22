@@ -1,6 +1,4 @@
-> This page is updated for version 1.0.6
-
-# **SLib complete setup guide for Godot projects.**
+# **SLib complete setup guide for Godot projects**
 
 > [!IMPORTANT]
 > Parameters in `%parameter_name%`, for use don't write `%`!
@@ -11,91 +9,69 @@ In SLib functions, some parameters can be set by default, this feature means tha
 
 To view and change the default parameters, Go to `Project > Project Settings > General > SLib` and open the `Defaults` dictionary, Here you can change the parameters you want.
 
+> [!Note]
+> To see SLib settings, you should activate `Show Advanced Setting` in Project Settings window.
+
 ## Step 2: File Manage By SLib
 
-### Global File Location Manger (GFL)
+### Global File Location System (GFL)
 
 SLib provides a few additional features for saving and loading your project files, one of these features is keeping the path of the files in a global environment with access through the UI. To use this feature:
 1. Go to `Project > Project Settings > General`, turn `Advanced Settings` on and Scroll down to `SLib`, open the `File Locations` dictionary, here the saved paths will be displayed. Every project should have a `Log` key here where the log files are stored, you can change its value but **never delete it**.
 2. In the `New Key` and `New Value` sections, by clicking on the pencil mark, set the key type and the value type to `String`.
 3. Now write the name of your file path in the `New Key` section and specify its path in the `New Value` section. Finally click on `Add Key/Value Pair` option to add your file path, you can have any number of file path.
-4. To use your file path, just use `SLib.file_path(%key%)`, this is the key you specified in the project settings. Now you can use this function instead of your filepath.
-
-> [!TIP]
-> We recommend that you use the corresponding variable name for your file path key that holds the file value, this way you can use SLib's advanced features in addition to increasing the readability of your code.
+4. Also you can define new file path at runtime, for add file path use `SLib.set_file_path(%key%, %path%)` (This function also can change path of defined file path).
+5. To use your file path, just use `SLib.get_file_path(%key%)`, this is the key you specified in the project settings. Now you can use this function instead of your file path.
 
 ### File Path Converter In SLib
 
 In Godot, files are addressed locally (`res://`&`user://`), sometimes we need to get their full path, SLib has a function to convert local addresses to global:
 ```
-SLib.full_path(%local_path%)
+SLib.globalize_path(%local_path%)
+```
+And get local path from globalized path:
+```
+SLib.localize_path(%global_path%)
 ```
 
-### SLib File Manager With FileAccess
+### SLib Advanced File Manager
+
+From version 1.1.0, the SLib Advanced File Manager feature is available, providing you with many capabilities.
+
+> [!Note]
+> SLib Advanced File Manager use file extension for use correct buffer to load/save data.
+
+#### Load File Content
+
+To get data from files, you can use `SLib.load_file()`, this can return stored content in file to you from this files:
+
+**1. Config Files:** Files in config formatting should have `.ini` extension. For this files, use `SLib.load_file(%file_location%, %data_type%, %default_value%, "%section%/%key%")` to get data from key `%key%` in sections `%section%` in file `%file_location%`. For config files, 2nd parameter isn't matter, so you can set it to `TYPE_NIL` or any type, also you can set it to type of your data to increase your code readability.
+
+**2. JSON Files:** Files in JSON formatting (`.json` files) can open with `SLib.load_file(%file_location%, %data_type%, %default_value%)`. 2nd and 3rd parameters are optional and you can ignore them. parameter `%data_type%` have no effect same as Config files so you can use `SLib.load_file(%file_location%)` when `%default_value%` isn't matter for you (or you need to set it to `null`).
+
+**3. Resource Files:** To open `.res`, `.tres`, `.scn` & `.tscn` you can use `SLib.load_file(%file_location%, %data_type%, %default_value%)`, work with this file is same as JSON files and you can ignore 2nd and 3rd parameter and just set 1st parameter.
+
+**4. Other Files:** For working with other files, you must specify data type, this will change way for load data (such as String, Binary and other). you should set correct `%data_type%` in `SLib.load_file(%file_location%, %data_type%, %default_value%)` from `Variant.Type`. Also you can load bytes (custom buffer) using `TYPE_PACKED_BYTE_ARRAY`.
+
+#### Save Data to File
+
+You can save data in any file in fastest time with SLib! This can have 4 types same as load data, because SLib uses a unique logic for both save and load (In save we haven't need to `%data_type%` instead, SLib find type from data):
+
+**1. Config Files:** Files in config formatting should have `.ini` extension. For this files, use `SLib.save_file(%file_location%, %data%, "%section%/%key%")` to save data to key `%key%` in sections `%section%` in file `%file_location%`.
+
+**2. JSON Files:** Save data in files in JSON formatting (`.json` files) can be done with `SLib.save_file(%file_location%, %data%)`.
+
+**3. Resource Files:** To save `.res`, `.tres`, `.scn` & `.tscn` you can use `SLib.save_file(%file_location%, %data%)`.
+
+**4. Other Files:** For working with other files, data type will change way for save data (such as String, Binary and other). Also you can save bytes (custom buffer) when you have `PackedByteArray`s.
+
+#### Backup Files
+
+For have more time to pay attention to your project, SLib also have some small functions with other complex functions. Backup function (`SLib.backup_file()`) is from this type, this function will load data and save it in other file with a `%suffix%` in name, to use this function you can have loading method in your mind, but don't forget %suffix% parameter!
 
 > [!IMPORTANT]
-> 1. **Load** function returns only the contents of the file, to store the contents of the file in a variable type the line, go before `SLib.load_file...` add the variable name and the `=` sign.
-> 2. If you are using [SLib **G**lobal **F**ile **L**ocations](https://github.com/Subject-Team/SLib/wiki/Learn-how-to-use-SLib/_edit#global-file-location-manger) for your file path, you should use "GFL Mode" column.
-
-|Managers |Descriptions |Use (Without GFL)|GFL Mode|
-|--------|------------|-----------------|--------|
-|Load |Returns the content saved in the file.|`SLib.load_file(%full_path%)`|`SLib.load_file(SLib.get_file_path(%path_key%))`
-|Save |Saves the variable to the target file, creating it if the file does not exist.|`SLib.save_file(%full_path%, %variable%)`|`SLib.save_file(SLib.get_file_path(%path_key%), %variable%)`
-|Backup |Creates a backup file in same destination.|`SLib.backup_file(%full_path%)`|`SLib.backup_file(SLib.file_path(%path_key%))`
-
-### SLib File Manager For Config Files
-
-This system is created to work with config files (`.ini`).
-
-> [!NOTE]
-> Due to incomplete macros for this feature, only simple mode is supported and advanced and fast modes are not available.
-
-> [!IMPORTANT]
-> 1. **Load** returns only the contents of the file, to store the contents of the file in a variable type the line, press the `right arrow` key on the keyboard, before `SLib.load_config_file...` add the variable name and the `=` sign.
-> 2. If you are using "SLib **G**lobal **F**ile **L**ocations", you should use "GFL Mode" column.
-> 3. This file manager only for config files (`.ini`)!
-
-|Manager|Descriptions|Use (Without GFL)|GFL Mode|
-|-------|------------|-----------------|--------|
-|Load|Use this method to load the content of a config file.|`SLib.load_config_file(%full_path%)`|`SLib.load_config_file(SLib.file_path(%path_key%))`
-|Save|Saves the variable to the target file, creating it if the file does not exist.|`SLib.save_config_file(%full_path%, %variable%)`|`SLib.save_config_file(SLib.file_path(%path_key%), %variable%)`
-|Backup|Creates a backup of the target file and saves it next to the original file with the default suffix specified in the project settings.|`SLib.backup_config_file(%full_path%)`|`SLib.backup_config_file(SLib.file_path(%path_key%))`
-
-### SLib JSONFile System
-
-> [!NOTE]
-> Due to incomplete macros for this feature, only simple mode is supported and advanced and fast modes are not available.
-
-> [!IMPORTANT]
-> 1. **Load** returns only the contents of the file, to store the contents of the file in a variable type the line, press the `right arrow` key on the keyboard, before `SLib.load_json_file...` add the variable name and the `=` sign.
-> 2. If you are using "SLib **G**lobal **F**ile **L**ocations", you should use "GFL Mode" column.
-> 3. This file manager only for json files (`.json`)!
-
-This system enables automatic communication with `.json` files.
-
-|Manager|Descriptions|Use (Without GFL)|GFL Mode|
-|-------|------------|-----------------|--------|
-|Load|Use this method to load the content of a JSON file|`SLib.load_json_file(%full_path%)`|`SLib.load_json_file(SLib.file_path(%path_key%))`
-|Save|Saves the variable to the target file, creating it if the file does not exist.|`SLib.save_json_file(%full_path%, %variable%)`|`SLib.save_json_file(SLib.file_path(%path_key%), %variable%)`
-|Backup|Creates a backup of the target file and saves it next to the original file with the default suffix specified in the project settings.|`SLib.backup_json_file(%full_path%)`|`SLib.backup_json_file(SLib.file_path(%path_key%))`
-
-### SLib ResourceFile System
-
-> [!NOTE]
-> Due to incomplete macros for this feature, only simple mode is supported and advanced and fast modes are not available.
-
-> [!IMPORTANT]
-> 1. **Load** returns only the contents of the file, to store the contents of the file in a variable type the line, press the `right arrow` key on the keyboard, before `SLib.load_resource_file...` add the variable name and the `=` sign.
-> 2. If you are using "SLib **G**lobal **F**ile **L**ocations", you should use "GFL Mode" column.
-> 3. This file manager only for resource files (`.tres`)!
-
-This system allows you to load, save and backup `.tres` files.
-
-|Manager|Descriptions|Use (Without GFL)|GFL Mode|
-|-------|------------|-----------------|--------|
-|Load|Use this method to load the content of a resource file|`SLib.load_resource_file(%full_path%)`|`SLib.load_resource_file(SLib.file_path(%path_key%))`
-|Save|Saves the variable to the target file, creating it if the file does not exist.|`SLib.save_resource_file(%full_path%, %variable%)`|`SLib.save_resource_file(SLib.file_path(%path_key%), %variable%)`
-|Backup|Creates a backup of the target file and saves it next to the original file with the default suffix specified in the project settings.|`SLib.backup_resource_file(%full_path%)`|`SLib.backup_resource_file(SLib.file_path(%path_key%))`
+> 1. **Load** function returns only the contents of the file!
+> 2. If you are using [SLib **G**lobal **F**ile **L**ocations](https://github.com/Subject-Team/SLib/wiki/Learn-how-to-use-SLib#global-file-location-manger) for your file path, you can use `SLib.get_file_path(%key%)` instead of `%file_location%`.
 
 ## Step 3: Manage Tweens By SLib
 
