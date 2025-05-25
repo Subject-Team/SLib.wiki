@@ -1,13 +1,11 @@
-> This page is updated for version 1.0.7
-
 Due to the changes of Godot over time, SLib cannot support all its versions, therefore we announce the supported versions here:
 ## Godot Versions
 |Minimum version  |Latest full checked version (Recommended)|Latest version without bugs|
 |-----------------|-----------------------------------------|---------------------------|
-|Godot v4.0.stable|Godot v4.2.1.stable                      |Godot v4.3.stable          |
+|Godot v4.0.stable|Godot v4.3.stable                        |Godot v4.4.1.stable        |
 
 > [!NOTE]
-> Minimum version is the minimum version that you can use, due to the major changes of Godot in previous versions, you will encounter errors.
+> Minimum version is the minimum version that you can use, due to the major changes of Godot in previous versions you will encounter errors.
 >
 > Latest full checked version is fully compatible with all the features of SLib, due to the continuous update of Godot, unexpected errors may occur in the next updates.
 >
