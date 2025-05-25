@@ -1,1 +1,1 @@
-# This page was removed, please se [Participation Portal](https://github.com/Subject-Team/SLib/wiki/Participation-portal) instead!
+# This page was removed, please see [Participation Portal](https://github.com/Subject-Team/SLib/wiki/Participation-portal) instead!
