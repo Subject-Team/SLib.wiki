@@ -72,17 +72,11 @@ For have more time to pay attention to your project, SLib also have some small f
 > [!IMPORTANT]
 > 1. **Load** function returns only the contents of the file!
 > 2. If you are using [SLib **G**lobal **F**ile **L**ocations](https://github.com/Subject-Team/SLib/wiki/Learn-how-to-use-SLib#global-file-location-manger) for your file path, you can use `SLib.get_file_path(%key%)` instead of `%file_location%`.
+> 3. Backup function for config files just backup selected key!
 
-## Step 3: Manage Tweens By SLib
+## Step 3: Play Tweens By SLib
 
-SLib provides functions for managing tweens.
-|Function|Description|Macro (Recommended)|Normal Use|
-|--------|-----------|-------------------|----------|
-|Appear|This function shows an object and creates an animation to change its color.|`appear %object%`|`SLib.appear(%object%)`
-|Disappear|This function creates an animation to make an object disappear by changing its color to transparent.|`disappear %object%`|`SLib.disappear(%object%)`
-
-> [!NOTE]
-> If you wrote your code before installing SLib, you should know that these functions replace `object.show()` and `object.hide()`, so we recommend that you replace them.
+SLib provides `SLib.play_animation(%animation%)` to increase tween usage readability and simplify this task. To see available animations, press F1 and search for `SLibDocs` and navigate to `Animations` enum.
 
 ## Step 4: SLib Array Tools
 
@@ -91,10 +85,9 @@ SLib provides functions for managing tweens.
 In SLib you can sort arrays using a template array, this built-in feature is easily and quickly available.
 
 Patterns are like simple arrays, except that each object can be used only once, if there are multiple identical objects in the pattern, the pattern automatically holds the first object, and the rest of its equivalents are deleted. You can define patterns as variables or constants (constant is recommended). To sort by pattern; Just pass the Scrambled Array and pattern and the program will return the sorted array.
-
-|Macro (Recommended)|Normal Use|
-|-------------------|----------|
-|`sort %scramble_array% by %pattern%`|`SLib.patterned_sort(%scrambled_array% by %pattern%)`
+```
+SLib.patterned_sort(%scrambled_array%, %pattern%)
+```
 
 ### Unique Merger
 
@@ -119,78 +112,80 @@ print(merged_array) #prints [1,2,3,4,5,6]
 > print(my_array) #prints [1,2,3,5]
 > ```
 
+### Stringify Array
+You can marge all array items into one string using a `%seperator%`:
+```
+SLib.stringify_array(%array%, %seperator%)
+```
+
 ## Step 5: Manage Scenes with SLib
 
 ### Change Scene
 
 Switching between scenes in SLib is much easier, just type the name of the scene to move to it and you don't need the scene save path and its extension.
 
-|Formats|Uses|Macro (Recommended)|Normal Use|
-|-------|----|-------------------|----------|
-|Standard (Recommended)|Save the `.tres` files in the folder `res://Scene/` (the folder specified in the `ScenesFolder` parameter in the settings)|`go to scene %scene_name%` or `change scene %scene_name%` or `scene %scene_name%`|`SLib.change_scene(%scene_name%)`
-|Root folder|Save the `.tscn` files in `res://`|`change scene %scene_name% in "/root"` or `SLib.change_scene(%scene_name%, "/root")`
-|Custom folder|Choose the folder where you saved your scene|`change scene %scene_name% in %folder_name%` or `SLib.change_scene(%scene_name%, %folder_name%)`
+|Formats|Uses|Code|
+|-------|----|----------|
+|Standard (Recommended)|Save the `.tres` files in the folder `res://Scene/` (the folder specified in the `ScenesFolder` parameter in the settings)|`SLib.change_scene(%scene_name%)`
+|Root folder|Load scene from `res://` folder|`SLib.change_scene(%scene_name%, "/root")`
+|Custom folder|Choose the folder where you saved your scene|`SLib.change_scene(%scene_name%, %folder_name%)`
 
 > [!NOTE]
-> In Custom folder format, You can also call nested folders, for example can set %folder_name% to: `Scenes/Old Files`
+> In Custom folder format, You can also call nested folders, for example can set `%folder_name%` to: `Scenes/Old Files`
 
 ### Reload Scene
 
-In SLib you can reload the scene just by writing reload:
-```
-reload
-```
-Or you can use the full function:
+In SLib you can reload the scene just by writing:
 ```
 SLib.reload()
 ```
 
 ### Close Application
 
-Closing the program in SLib is very fast:
+Closing the program in SLib is very fast: `SLib.exit()`
 
-`exit` or `close` or `quit`
-
-Or you can use the full function:
-
-`SLib.exit()`
-
-You can also use a custom exit code:
-
-`SLib.exit(3)`
+You can also use a custom exit code like `SLib.exit(3)`.
 
 ## Step 6: Manage Nodes Using SLib
 
 ### Find Child By Class
-SLib can find the first child of a given class,  does not find class_name declarations:
 
-`find %class_name% in %parent_node%`
-
-Or you can use the full function:
-
-`SLib.find_child_of_class(%target_node%, %type_name%)`
+SLib can find the first child of a given class:
+```
+SLib.find_child_of_class(%target_node%, %type_name%)
+```
 
 You can also search for a child in Nod's Descendants:
 
 `SLib.find_child_of_class(%target_node%, %type_name%, true)`
 
+> [!Note]
+> does not find `class_name` declarations!
+
+SLib provides `free_all_children` function to excute `Object.free()` for all children of a node, with using:
+```
+SLib.free_all_children(%target_node%)
+```
+
 ## Step 7: Save And Receive Logs With SLib
 
-SLib creates a separate location for storing logs that allows you to manage them.
+SLib creates a separate file for storing logs that allows you to manage them.
 
 The log file will be saved in the location specified in the project settings.
 
-|Function|Description|Macro (Recommended)|Normal Use|
-|Save Logs|You can save anything as a log, which allows you to add new functionality to Godot's default logs.|`save log %log_value%`|`SLib.save_log(%log_value%)`
-|See Logs|To view the logs, you can use the print() command or open them in Godot, because the log file is encrypted and readable only by Godot.|`get log`|`SLib.get_log()`
+|Function|Description|Use|
+|-|-|-|
+|Save Logs|You can save anything as a log, which allows you to add new functionality to Godot's default logs.|`SLib.save_log(%log_value%)`
+|See Logs|To view the logs, you can use the print() command or open them in Godot, because the log file is encrypted and readable only by Godot.|`SLib.get_log()`
 
 ## Step 8: Using Project Settings With SLib
 
 You can change or get set values ​​for your program with the help of project settings, SLib allows you to find the settings you want quickly.
 
-|Function|Description|Macro (Recommended)|Normal Use|
-|Get Project Settings|Gets and returns project settings|`get ps %target_setting_path%`|`SLib.get_project_setting(%target_setting_path%)`
-|Change Project Settings|You can also change the project settings through the code|`set %value% for %target_setting_path% ps`|`SLib.set_project_setting(%target_setting_path%, %value%)`
+|Function|Description|Use|
+|-|-|-|
+|Get Project Settings|Gets and returns project settings|`SLib.get_project_setting(%target_setting_path%)`
+|Change Project Settings|You can also change the project settings through the code|`SLib.set_project_setting(%target_setting_path%, %value%)`
 
 ## Step 9: Communication With Operating System Using SLib
 
@@ -198,44 +193,40 @@ You can change or get set values ​​for your program with the help of project
 
 SLib allows you to access File Explorer, open web pages in a browser, or send an email to a specific email account using just one line.
 
-|Function|Macro (Recommended)|Normal Use|
-|Open files in File Explorer|`open %file_path%`|`SLib.os_open(%file_path%)`
-|Open web pages in browser|`open %url%`|`SLib.os_open(%url%)`
-|Send an email to a specific account|`open "mailto:%target_email_account%"`|`SLib.os_open("mailto:%target_email_account%")`
+|Function|Code|
+|-|-|
+|Open files in File Explorer|`SLib.os_open(%file_path%)`
+|Open web pages in browser|`SLib.os_open(%url%)`
+|Send an email to a specific account|`SLib.os_open("mailto:%target_email_account%")`
 
 > [!IMPORTANT]
-> 1. Open files in File Explorer only works with globalized path, Use `SLib.full_oath(%file_path%)` to convert a `res://` or `user://` path into a system path for use with this method.
-> 2. Use `String.uri_encode()` to encode characters within URLs in a URL-safe, portable way. This is especially required for line breaks. Otherwise, function may not work correctly in a project exported to the Web platform. 
+> Use `String.uri_encode()` to encode characters within URLs in a URL-safe, portable way. This is especially required for line breaks. Otherwise, function may not work correctly in a project exported to the Web platform. 
 
 > [!NOTE]
 > This method is implemented on Android, iOS, Web, Linux, macOS and Windows.
 
 ## Step 10: Pause Manage By SLib
 
-SLib can auto change get_tree().paused, if true, the SceneTree is paused. Doing so will have the following behavior:
+SLib can auto change `get_tree().paused`, if `true`, the `SceneTree` is paused. Doing so will have the following behavior:
 
 - 2D and 3D physics will be stopped. This includes signals and collision detection. 
 
-- Node._process(), Node._physics_process() and Node._input() will not be called anymore in nodes.
+- `Node._process()`, `Node._physics_process()` and `Node._input()` will not be called anymore in nodes.
 
 To automatically change the pause state:
 
-`change pause` or `SLib.change_pause()`
+`SLib.change_pause()`
 
 |Function|Use|
 |--------|---|
-|Pause|`pause` or `pause = true` or `SLib.change_pause(true)`
-|Unpause|`unpause` or `pause = false` or `SLib.change_pause(false)`
+|Pause|`SLib.change_pause(true)`
+|Unpause|`SLib.change_pause(false)`
 
 ## Step 11: SLib Dictionary Tools
 
 ### Reverse key and value
 
 SLib has a function that reverses the key-value pairs in a dictionary:
-
-`reverse dict %target_dictonary%`
-
-Or you can use the full function:
 
 `SLib.reverse_dict(%target_dictionary%)`
 
@@ -244,19 +235,15 @@ Or you can use the full function:
 
 ## Step 12: Work With Alerts, Errors and Warnings
 
-|Function|Description|Macro (Recommended)|Normal Use|
-|--------|-----------|-------------------|----------|
-|Alert|SLib has a system that displays a modal dialog box using the host OS's facilities with alert text and title.If you do not select a value for alert title, SLib will use the default value set in the project settings.|`alert %alert_text%` or `alert %alert_text% %alert_title%`|`SLib.send_alert(%alert_text%)` or `SLib.send_alert(%alert_text%, %alert_title%)`
-|Custom Errors For Debugger|SLib allows you to easily send an error to the editor.If you do not select a value for error text, SLib will use the default value set in the project settings.If you do not select a value for error sender, SLib will use the "Debugger".|`error` or `error %error_text%` or `error %error_text% from %error_sender%`|`SLib.send_error()` or `SLib.send_error(%error_text%)` or `SLib.send_error(%error_text%, %error_sender%)`
-|Custom Warnings For Debugger|SLib allows you to easily send a warning to the editor.If you do not select a value for warning text, SLib will use the default value set in the project settings.If you do not select a value for warning sender, SLib will use the "Debugger".|`warning` or `warning %warning_text%` or `warning %warning_text% from %warning_sender%`|`SLib.send_warnign()` or `SLib.send_warning(%warning_text%)` or `SLib.send_warning(%warning_text%, %warning_sender%)`
+|Function|Description|Normal Use|
+|--------|-----------|----------|
+|Alert|SLib has a system that displays a modal dialog box using the host OS's facilities with alert text and title.If you do not select a value for alert title, SLib will use the default value set in the project settings.|`SLib.send_alert(%alert_text%)` or `SLib.send_alert(%alert_text%, %alert_title%)`
+|Custom Errors For Debugger|SLib allows you to easily send an error to the editor.If you do not select a value for error text, SLib will use the default value set in the project settings.If you do not select a value for error sender, SLib will use the "Debugger".|`SLib.send_error()` or `SLib.send_error(%error_text%)` or `SLib.send_error(%error_text%, %error_sender%)`
+|Custom Warnings For Debugger|SLib allows you to easily send a warning to the editor.If you do not select a value for warning text, SLib will use the default value set in the project settings.If you do not select a value for warning sender, SLib will use the "Debugger".|`SLib.send_warnign()` or `SLib.send_warning(%warning_text%)` or `SLib.send_warning(%warning_text%, %warning_sender%)`
 
 ## Step 13: Delay Support & Asynchronous Programming By SLib
 
 SLib makes it easier for you to create delays in your program and the asynchronous programming process because it provides a faster way to use it:
-
-`wait %delay_time%`
-
-Or you can use the full function:
 
 `await SLib.wait(%delay_time%)`
 
@@ -267,10 +254,6 @@ Or you can use the full function:
 
 For time-based smooth interpolation there is a frame-dependant function in SLib:
 
-`exp_decay %float_1% %float_2% %decay% %delta%`
-
-Or you can use the full function:
-
 `SLib.exp_decay(%float_1%, %float_2%, %decay%, %delta%)`
 
 > [!TIP]
@@ -280,7 +263,7 @@ Or you can use the full function:
 
 SLib can cast a ray and return the raycast result:
 
-`cast ray %from% %to% %exclude% %world%` or `SLib.cast_ray_between_points(%from%, %to%, %exclude%, %world%)`
+`SLib.cast_ray_between_points(%from%, %to%, %exclude%, %world%)`
 
 Example usage:
 ```
@@ -299,10 +282,13 @@ else:
 
 SLib can find the local IP address of the operating system:
 
-`get ip` or `SLib.get_local_ip()`
+`SLib.get_local_ip()`
 
-## Step 17: The End!
+## Step 17: Bad words filtering
+to avoid using bad words in games (for example usernames in online games) you can check strings with: `SLib.is_word_ok(%string%)`
+
+## Step 18: The End!
 
 You've learned how to use SLib, now you're ready to make the most of it.
 
-Also, if you are interested in participating in the project, [see this section](https://github.com/Subject-Team/SLib/edit/1.0.4/README.md#contribute).
+Also, if you are interested in participating in the project, see contribution guides.
