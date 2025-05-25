@@ -1,5 +1,3 @@
-> This page is updated for version 1.0.7
-
 You can contribute to the SLib in several ways. This repo is a place to discuss and collaborate!
 
 After you have chosen your contribution type, go to the [contribution guide](https://github.com/Subject-Team/SLib/wiki/Contribute-guide).
