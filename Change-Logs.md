@@ -90,6 +90,7 @@
 - Fix logic bugs in (F)load_file
 - Fix (A)fade_in bug
 - Fix relative animations logic
+- Fix access to key in loading config files
 ## Other
 - ~~file_update [#32](https://github.com/Subject-Team/SLib/pull/32)~~ (Note: Replaced by "SLib AFMS")
 - More type hints
